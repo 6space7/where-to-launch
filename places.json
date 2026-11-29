@@ -1043,7 +1043,16 @@
     "url": "https://codeberg.org",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://codeberg.org/",
+      "monthly_visits": 2200000,
+      "global_rank": 26204,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 30840
+      }
+    }
   },
   {
     "id": "gitlab-explore",
@@ -1059,7 +1068,16 @@
     "url": "https://ossinsight.io",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://ossinsight.io/",
+      "monthly_visits": 97200,
+      "global_rank": 385620,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 388792
+      }
+    }
   },
   {
     "id": "openfuture-ai",
@@ -1067,7 +1085,16 @@
     "url": "https://openfuture.ai",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://openfuture.ai/",
+      "monthly_visits": 33600,
+      "global_rank": 942996,
+      "country_rank": {
+        "country_code": "VN",
+        "rank": 43682
+      }
+    }
   },
   {
     "id": "futurepedia",
@@ -1075,7 +1102,16 @@
     "url": "https://futurepedia.io",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://futurepedia.io/",
+      "monthly_visits": 527700,
+      "global_rank": 97322,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 123932
+      }
+    }
   },
   {
     "id": "startupwizz",
@@ -1091,7 +1127,16 @@
     "url": "http://www.engadget.com/",
     "description": "A technology publication covering consumer products and gadgets.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://engadget.com/",
+      "monthly_visits": 6600000,
+      "global_rank": 11706,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 3944
+      }
+    }
   },
   {
     "id": "index-co",
@@ -1107,7 +1152,16 @@
     "url": "http://www.gizmodo.com/",
     "description": "Everything is technology.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://gizmodo.com/",
+      "monthly_visits": 12200000,
+      "global_rank": 5979,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 2047
+      }
+    }
   },
   {
     "id": "r-entrepreneur",
@@ -1123,7 +1177,16 @@
     "url": "https://www.huffpost.com/",
     "description": "Liberal oriented American online news aggregator.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://huffpost.com/",
+      "monthly_visits": 34200000,
+      "global_rank": 1857,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 482
+      }
+    }
   },
   {
     "id": "pando-daily",
@@ -1139,7 +1202,16 @@
     "url": "https://readwrite.com",
     "description": "The latest news, analysis, and conversation in edge technologies.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://readwrite.com/",
+      "monthly_visits": 38100,
+      "global_rank": 897275,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 579787
+      }
+    }
   },
   {
     "id": "entrepreneurship-for-the-masses",
