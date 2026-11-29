@@ -492,7 +492,16 @@
     "url": "https://sell.appsumo.com/",
     "description": "A marketplace where software vendors can apply to launch a deal for their products.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://appsumo.com/",
+      "monthly_visits": 1400000,
+      "global_rank": 36346,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 26088
+      }
+    }
   },
   {
     "id": "stacksocial",
@@ -500,7 +509,16 @@
     "url": "https://www.stackcommerce.com/advertise",
     "description": "A marketplace where businesses can apply to distribute software and digital products.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://stacksocial.com/",
+      "monthly_visits": 1200000,
+      "global_rank": 42543,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 14543
+      }
+    }
   },
   {
     "id": "free-for-dev",
@@ -516,7 +534,16 @@
     "url": "https://console.dev",
     "description": "A publication where developers can submit tools for consideration in its newsletter.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://console.dev/",
+      "monthly_visits": null,
+      "global_rank": 2076329,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 724801
+      }
+    }
   },
   {
     "id": "api-list",
@@ -532,7 +559,16 @@
     "url": "https://rapidapi.com",
     "description": "A marketplace where developers can publish and distribute APIs.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://rapidapi.com/",
+      "monthly_visits": 905600,
+      "global_rank": 40680,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 12758
+      }
+    }
   },
   {
     "id": "webcurate",
@@ -556,7 +592,16 @@
     "url": "https://libhunt.com",
     "description": "An open-source discovery site that accepts additions to its library and project catalogs.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://libhunt.com/",
+      "monthly_visits": 247000,
+      "global_rank": 168074,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 275194
+      }
+    }
   },
   {
     "id": "openalternative",
@@ -588,7 +633,16 @@
     "url": "https://opensourcealternative.to",
     "description": "A directory where users can suggest open-source alternatives to commercial software.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://opensourcealternative.to/",
+      "monthly_visits": 199700,
+      "global_rank": 194198,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 48399
+      }
+    }
   },
   {
     "id": "toolify",
@@ -596,7 +650,16 @@
     "url": "https://www.toolify.ai/submit",
     "description": "An AI tool directory where makers can submit products for discovery.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://toolify.ai/",
+      "monthly_visits": 979000,
+      "global_rank": 59075,
+      "country_rank": {
+        "country_code": "CN",
+        "rank": 15624
+      }
+    }
   },
   {
     "id": "nextbigwhat",
@@ -620,7 +683,16 @@
     "url": "https://www.moddb.com/",
     "description": "A community and directory where game developers can publish games and mods.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://moddb.com/",
+      "monthly_visits": 7300000,
+      "global_rank": 6416,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 8366
+      }
+    }
   },
   {
     "id": "stompstart",
@@ -644,7 +716,13 @@
     "url": "https://killerstartups.com/how-to-submit/",
     "description": "A startup publication that accepts founder submissions for editorial features.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://killerstartups.com/",
+      "monthly_visits": 255,
+      "global_rank": null,
+      "country_rank": null
+    }
   },
   {
     "id": "financesonline",
@@ -660,7 +738,16 @@
     "url": "https://inc42.com/startup-submission/",
     "description": "A startup publication with a submission form for Indian startups seeking coverage.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://inc42.com/",
+      "monthly_visits": 915600,
+      "global_rank": 68610,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 5738
+      }
+    }
   },
   {
     "id": "superlaunch",
@@ -684,7 +771,16 @@
     "url": "https://trustpilot.com",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://trustpilot.com/",
+      "monthly_visits": 81100000,
+      "global_rank": 634,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 796
+      }
+    }
   },
   {
     "id": "clutch",
@@ -692,7 +788,16 @@
     "url": "https://clutch.co",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://clutch.co/",
+      "monthly_visits": 2300000,
+      "global_rank": 27597,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 29126
+      }
+    }
   },
   {
     "id": "saaspedia",
@@ -724,7 +829,16 @@
     "url": "https://hashnode.com",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://hashnode.com/",
+      "monthly_visits": 344900,
+      "global_rank": 108534,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 27916
+      }
+    }
   },
   {
     "id": "reddit-r-sideproject",
@@ -772,7 +886,16 @@
     "url": "https://stacker.news",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://stacker.news/",
+      "monthly_visits": 37300,
+      "global_rank": 861996,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 436873
+      }
+    }
   },
   {
     "id": "peerlist",
@@ -796,7 +919,16 @@
     "url": "https://wellfound.com",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://wellfound.com/",
+      "monthly_visits": 4700000,
+      "global_rank": 9303,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 1448
+      }
+    }
   },
   {
     "id": "f6s",
@@ -804,7 +936,16 @@
     "url": "https://f6s.com",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://f6s.com/",
+      "monthly_visits": 1100000,
+      "global_rank": 42681,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 32801
+      }
+    }
   },
   {
     "id": "slant",
@@ -852,7 +993,16 @@
     "url": "https://builtwith.com",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://builtwith.com/",
+      "monthly_visits": 1400000,
+      "global_rank": 39983,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 40367
+      }
+    }
   },
   {
     "id": "foss-post",
@@ -868,7 +1018,16 @@
     "url": "https://itsfoss.com",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://itsfoss.com/",
+      "monthly_visits": 758800,
+      "global_rank": 82930,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 66931
+      }
+    }
   },
   {
     "id": "open-source-software-directory",
