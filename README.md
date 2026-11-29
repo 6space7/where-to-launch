@@ -2,7 +2,7 @@
 
 A curated JSON directory of places to launch and promote your startup, with traffic estimates where available.
 
-The dataset lives in [places.json](places.json). Each entry describes one place to share your product. The first entry is Product Hunt.
+The dataset lives in [places.json](places.json). Browse the [full directory](PLACES.md) for all launch and promotion sites.
 
 ## Recommended sites
 
@@ -25,8 +25,10 @@ The dataset lives in [places.json](places.json). Each entry describes one place 
 | [ModDB](https://www.moddb.com/) | 6,416 | 7,300,000 | Indie games and mods looking for visibility with a gaming community. |
 | [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | Self-hostable open-source tools positioned as alternatives to proprietary software. |
 | [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | Indian startups pitching for editorial coverage in their startup ecosystem. |
+| [TechCrunch](https://techcrunch.com/got-a-tip/) | 9,165 | 8,600,000 | Newsworthy startup milestones pitched to a technology newsroom for possible coverage. |
+| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — | Sharing a side project and asking other makers for feedback. |
 
-A dash indicates that traffic figures are unavailable.
+Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 
 ## Data format
 
