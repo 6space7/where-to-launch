@@ -22,7 +22,16 @@
     "url": "https://www.uneed.best/",
     "description": "A product launch directory that showcases new software, websites, and digital tools.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://uneed.best/",
+      "monthly_visits": 201100,
+      "global_rank": 203612,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 48996
+      }
+    }
   },
   {
     "id": "peerlist-launchpad",
@@ -47,7 +56,16 @@
     "url": "https://betalist.com",
     "description": "A directory that lets early-stage startups present their products to early adopters.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://betalist.com/",
+      "monthly_visits": 274200,
+      "global_rank": 146676,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 25081
+      }
+    }
   },
   {
     "id": "microlaunch",
@@ -63,7 +81,16 @@
     "url": "https://devhunt.org",
     "description": "A launch platform and directory for developer tools.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://devhunt.org/",
+      "monthly_visits": 106900,
+      "global_rank": 370668,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 94191
+      }
+    }
   },
   {
     "id": "fazier",
@@ -71,7 +98,16 @@
     "url": "https://fazier.com",
     "description": "A product launch directory with daily listings for new digital products.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://fazier.com/",
+      "monthly_visits": 98200,
+      "global_rank": 413644,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 494247
+      }
+    }
   },
   {
     "id": "tinylaunch",
@@ -79,7 +115,16 @@
     "url": "https://www.tinylaunch.com/",
     "description": "A launch directory for products built by indie makers and small teams.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://tinylaunch.com/",
+      "monthly_visits": 89500,
+      "global_rank": 423785,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 470068
+      }
+    }
   },
   {
     "id": "smol-launch",
