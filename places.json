@@ -661,5 +661,2989 @@
     "description": "A startup publication with a submission form for Indian startups seeking coverage.",
     "submission_pricing": null,
     "traffic": null
+  },
+  {
+    "id": "superlaunch",
+    "name": "SuperLaunch",
+    "url": "https://superlaunch.io",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "launched",
+    "name": "Launched!",
+    "url": "https://launched.io",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "trustpilot",
+    "name": "Trustpilot",
+    "url": "https://trustpilot.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "clutch",
+    "name": "Clutch",
+    "url": "https://clutch.co",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "saaspedia",
+    "name": "SaaSPedia",
+    "url": "https://saaspedia.io",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "toolfinder",
+    "name": "ToolFinder",
+    "url": "https://toolfinder.wiki",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "saas-database",
+    "name": "SaaS Database",
+    "url": "https://saasdatabase.net",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "hashnode",
+    "name": "Hashnode",
+    "url": "https://hashnode.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "reddit-r-sideproject",
+    "name": "Reddit r/SideProject",
+    "url": "https://www.reddit.com/r/SideProject",
+    "description": "Reddit-Side projects is a great subreddit for new startups to get feedback on ideas for businesses and small side projects",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "reddit-r-saas",
+    "name": "Reddit r/SaaS",
+    "url": "https://www.reddit.com/r/SaaS",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "reddit-r-wordpress",
+    "name": "Reddit r/WordPress",
+    "url": "https://www.reddit.com/r/Wordpress",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "reddit-r-webhosting",
+    "name": "Reddit r/webhosting",
+    "url": "https://www.reddit.com/r/webhosting",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "reddit-r-indiehackers",
+    "name": "Reddit r/indiehackers",
+    "url": "https://www.reddit.com/r/indiehackers",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "stacker-news",
+    "name": "Stacker News",
+    "url": "https://stacker.news",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "peerlist",
+    "name": "Peerlist",
+    "url": "https://peerlist.io/scroll",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "startup-tile",
+    "name": "Startup Tile",
+    "url": "https://startuptile.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "wellfound",
+    "name": "Wellfound",
+    "url": "https://wellfound.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "f6s",
+    "name": "F6S",
+    "url": "https://f6s.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "slant",
+    "name": "Slant",
+    "url": "https://slant.co",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "dev-resources",
+    "name": "Dev Resources",
+    "url": "https://devresources.info",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "devsuite",
+    "name": "DevSuite",
+    "url": "https://devsuite.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "toolsforcreators",
+    "name": "ToolsForCreators",
+    "url": "https://toolsforcreators.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "github-awesome-lists",
+    "name": "GitHub Awesome Lists",
+    "url": "https://github.com/sindresorhus/awesome",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "builtwith",
+    "name": "BuiltWith",
+    "url": "https://builtwith.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "foss-post",
+    "name": "FOSS Post",
+    "url": "https://fosspost.org",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "it-s-foss",
+    "name": "It's FOSS",
+    "url": "https://itsfoss.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "open-source-software-directory",
+    "name": "Open Source Software Directory",
+    "url": "https://opensourcesoftwaredirectory.com",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "codeberg",
+    "name": "Codeberg",
+    "url": "https://codeberg.org",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "gitlab-explore",
+    "name": "GitLab Explore",
+    "url": "https://gitlab.com/explore",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "oss-insight",
+    "name": "OSS Insight",
+    "url": "https://ossinsight.io",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "openfuture-ai",
+    "name": "OpenFuture AI",
+    "url": "https://openfuture.ai",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "futurepedia",
+    "name": "Futurepedia",
+    "url": "https://futurepedia.io",
+    "description": null,
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "startupwizz",
+    "name": "StartupWizz",
+    "url": "http://www.startupwizz.com/submit-a-startup/",
+    "description": "Their goal is to find some of the most disruptive, niche and interesting startups that our peers and investors want to know about. So, if you have a startup or work for one, go ahead and submit a startup this Startup Directory.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "engadget",
+    "name": "Engadget",
+    "url": "http://www.engadget.com/",
+    "description": "A technology publication covering consumer products and gadgets.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "index-co",
+    "name": "Index.co",
+    "url": "https://index.co/",
+    "description": "Index’s purpose is to be a business intelligence tool that tracks thousands of tech companies around the world.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "gizmodo",
+    "name": "Gizmodo",
+    "url": "http://www.gizmodo.com/",
+    "description": "Everything is technology.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-entrepreneur",
+    "name": "r/Entrepreneur",
+    "url": "https://www.reddit.com/r/Entrepreneur",
+    "description": "A subreddit for discussing entrepreneurship and sharing startup experiences.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "huffpost",
+    "name": "HuffPost",
+    "url": "https://www.huffpost.com/",
+    "description": "Liberal oriented American online news aggregator.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "pando-daily",
+    "name": "Pando Daily",
+    "url": "https://pando.com/",
+    "description": "Speaking truth to the new power.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "readwrite",
+    "name": "Readwrite",
+    "url": "https://readwrite.com",
+    "description": "The latest news, analysis, and conversation in edge technologies.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurship-for-the-masses",
+    "name": "Entrepreneurship For The Masses",
+    "url": "https://www.facebook.com/groups/603124566455283",
+    "description": "Entrepreneurship for the masses is a Facebook group that helps you start your business through advertisements, tips, and helpful insights.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "legit-entrepreneurship-2021",
+    "name": "Legit Entrepreneurship 2021",
+    "url": "https://www.facebook.com/groups/WorkAtHome2017/",
+    "description": "This entrepreneurship group provides a place for entrepreneurs to post about what they do, advertise their business, and create networks.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "american-entrepreneurs-business-networking-in-the-united-states",
+    "name": "American Entrepreneurs (Business Networking in the United States)",
+    "url": "https://www.facebook.com/groups/1097268903625200/",
+    "description": "This entrepreneurship group is ideal for entrepreneurs seeking business partnerships and/or investments. Browse group discussions and get to know how business life is going on in the USA.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "it-msp-entrepreneurs",
+    "name": "IT/MSP Entrepreneurs",
+    "url": "https://www.facebook.com/groups/itentrepreneurship/",
+    "description": "If you are working with SaaS, apps, or any other digital business type, this entrepreneurship group will be an excellent resource for you to network and read the newest trends within IT.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "digital-nomads-entrepreneurs",
+    "name": "Digital Nomads & Entrepreneurs",
+    "url": "https://www.facebook.com/groups/cocktailswithjse/",
+    "description": "This entrepreneurs group is for digital nomads looking for guidance, resources, and support to enhance their finances,",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "small-business-owners-australia",
+    "name": "Small Business Owners Australia",
+    "url": "https://www.facebook.com/groups/1257990327655627/",
+    "description": "Small Business Australia is an entrepreneurship group dedicated to supporting and helping businesses connect, grow, and prosper in the marketplace.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "digital-nomad-entrepreneurs",
+    "name": "Digital Nomad Entrepreneurs",
+    "url": "https://www.facebook.com/groups/digitalnomadentrepreneurs/",
+    "description": "This entrepreneurs group was made for digital nomads looking for business opportunities and tips and tools.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs",
+    "name": "Entrepreneurs",
+    "url": "https://www.facebook.com/groups/entrepreneurA1",
+    "description": "The purpose of this group is for entrepreneurs to find support in starting their own product lines.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "darren-brown-s-business-networking-community",
+    "name": "Darren Brown's Business Networking Community",
+    "url": "https://www.facebook.com/groups/248098146065894",
+    "description": "This group gives entrepreneurs a safe place to ask important questions, share new ideas, and make valuable connections. We are very strict on bullying and trash talk. This is an extremely uplifting and encouraging community.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "facebook-blueprint-certification-prep",
+    "name": "Facebook Blueprint Certification Prep",
+    "url": "https://www.facebook.com/groups/1230029890426612",
+    "description": "Group’s mission is to help millions of marketers to have a successful digital marketing career by building community and sharing tips, tricks, and hacks.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "small-business-networking",
+    "name": "Small Business Networking",
+    "url": "https://www.facebook.com/groups/117547242139482",
+    "description": "The small business networking group was created to help small businesses grow and increase sales by connecting with other company owners and growth marketers.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "tribe-of-unstoppables",
+    "name": "Tribe of UNSTOPPABLES",
+    "url": "https://www.facebook.com/groups/2080754075505322",
+    "description": "This group offers an entrepreneurship community for business owners and entrepreneurs that want to build a profitable, scalable business online.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs-lets-build-together",
+    "name": "Entrepreneurs – Lets build together",
+    "url": "https://www.facebook.com/groups/entrepreneursletsbuildtogether",
+    "description": "This group is meant for Business Owners, Entrepreneurs, and people wanting to start a business, to post about their business products, programs, and/or services.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "small-business-owners-united",
+    "name": "Small Business Owners United",
+    "url": "https://www.facebook.com/groups/sbownersunited",
+    "description": "Entrepreneurs with digital and physical products are welcome to join this group.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs-of-valuetainment",
+    "name": "Entrepreneurs of Valuetainment",
+    "url": "https://www.facebook.com/groups/242687019576644",
+    "description": "If you have been watching the Valuetainment YouTube channel, you must know about this entrepreneurs group as well.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "billionaires-mindset",
+    "name": "BILLIONAIRES MINDSET",
+    "url": "https://www.facebook.com/groups/137883027053456/",
+    "description": "BILLIONAIRES MINDSET is a motivational Facebook group created to support entrepreneurs by encouraging members to spread every quote and/or motivation.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-disruptive-entrepreneurs-community",
+    "name": "The Disruptive Entrepreneurs Community",
+    "url": "https://www.facebook.com/groups/DisruptiveEntrepreneursCommunity",
+    "description": "This is a community for start-up entrepreneurs, scale-up entrepreneurs, business owners & part-time entrepreneurs.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "success-mindset-small-business-owners-start-ups-entrepreneurs",
+    "name": "Success Mindset – Small business Owners, Start-ups & Entrepreneurs",
+    "url": "https://www.facebook.com/groups/2115792128697507",
+    "description": "Success Mindset is a group especially for business owners, start-ups, and entrepreneurs. This group exists to help you build your business or take it to the next level by creating a successful mindset.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "black-entrepreneurs-worldwide",
+    "name": "Black Entrepreneurs Worldwide",
+    "url": "https://www.facebook.com/groups/BlackEntrepreneurNetwork",
+    "description": "Black Entrepreneurs Worldwide is a business networking community and support group for black small business owners and entrepreneurs.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "black-entrepreneurs-united",
+    "name": "Black Entrepreneurs United",
+    "url": "https://www.facebook.com/groups/2066801190056697/",
+    "description": "Black Entrepreneurs United is all about uniting black entrepreneurs. Come in the group and share your business story with other, likeminded people.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "startups-small-business-self-employed-entrepreneurs-investors-fintech",
+    "name": "Startups, Small Business, Self Employed, Entrepreneurs, Investors, Fintech",
+    "url": "https://www.facebook.com/groups/170655433585219/",
+    "description": "This startup community group is meant to promote one’s business, product, and/or service. People are allowed to share their business pages, to gain some more popularity. NB: Only for UK Entrepreneurs.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "investors-venture-capital-angel-investors",
+    "name": "INVESTORS, VENTURE CAPITAL & ANGEL INVESTORS",
+    "url": "https://www.facebook.com/groups/163532644363920/",
+    "description": "Want to know how to invest or get investment? This Facebook group connects investors and young startups seeking funds under one group.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "start-your-own-business-project-ideas",
+    "name": "Start Your Own Business & Project Ideas.",
+    "url": "https://www.facebook.com/groups/761188573945900",
+    "description": "This Facebook entreprener Group is wonderful for tips on how to start your own business and mingle with other entrepreneurs.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "small-businesses",
+    "name": "Small Businesses",
+    "url": "https://www.facebook.com/groups/smallbuz",
+    "description": "Join this entrepreneurs community, as like-minded members can be an excellent support for your journey. You will also be able to advertise your business for FREE.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "small-capital-business-ideas-post-here",
+    "name": "Small Capital Business Ideas Post Here",
+    "url": "https://www.facebook.com/groups/SmallCapitalBusinessIdeasPostHere",
+    "description": "This is a group for sharing business ideas that can help people start their own business with small capital to make entrepreneurs’ lives a little easier.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "uk-small-businesses-owners",
+    "name": "UK Small Businesses Owners",
+    "url": "https://www.facebook.com/groups/uksmallbusinessowners/",
+    "description": "The UK Small Business Owners group is a place to share ideas, useful content and get support from other business owners in the UK.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "small-business-owners-networking",
+    "name": "Small Business Owners Networking",
+    "url": "https://www.facebook.com/groups/217671642075661/",
+    "description": "This is a networking group for all small business owners. You can share your product to help promote and grow your venture.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "small-business-usa",
+    "name": "Small Business USA",
+    "url": "https://www.facebook.com/groups/163608897894154",
+    "description": "This is a Facebook entrepreneurship group where you can post any news about your business, get feedback, and advice.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "small-business-ideas",
+    "name": "Small Business Ideas",
+    "url": "https://www.facebook.com/groups/1503621453039211/",
+    "description": "These type of entrepreneur groups are for sharing business ideas and opportunities. Join this group if you want to expand your network.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "business-from-home",
+    "name": "Business from Home",
+    "url": "https://www.facebook.com/groups/businessfh/",
+    "description": "This Facebook entrepreneurship group is an excellent source of information related to working from home and remote jobs.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "socal-business-owners",
+    "name": "SoCal Business Owners",
+    "url": "https://www.facebook.com/groups/socalbusinessowners/",
+    "description": "The SoCal Business Owners Facebook entrepreneur groups is for sharing ideas, and gaining helpful suggestions online.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "business-owners-in-usa-canada",
+    "name": "Business Owners in USA/Canada",
+    "url": "https://www.facebook.com/groups/500640940273535/",
+    "description": "In this entrepreneurs group, you can post job opportunities, career development events, networking events, and business opportunities.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "start-up-business-help-and-advice-uk",
+    "name": "Start Up Business Help and Advice UK",
+    "url": "https://www.facebook.com/groups/startupbusinesshelp/",
+    "description": "This entrepreneurship group is made as a resource of help and advice for new and recent businesses.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-marketing",
+    "name": "r/Marketing",
+    "url": "https://www.reddit.com/r/marketing",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-askmarketing",
+    "name": "r/AskMarketing",
+    "url": "https://www.reddit.com/r/AskMarketing",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-socialmedia",
+    "name": "r/SocialMedia",
+    "url": "https://www.reddit.com/r/SocialMedia",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-copywriting",
+    "name": "r/CopyWriting",
+    "url": "https://www.reddit.com/r/CopyWriting",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-advertising",
+    "name": "r/Advertising",
+    "url": "https://www.reddit.com/r/Advertising",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-webmarketing",
+    "name": "r/WebMarketing",
+    "url": "https://www.reddit.com/r/WebMarketing",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-emailmarketing",
+    "name": "r/EmailMarketing",
+    "url": "https://www.reddit.com/r/EmailMarketing",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-sales",
+    "name": "r/Sales",
+    "url": "https://www.reddit.com/r/Sales",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-plugyourproduct",
+    "name": "r/Plugyourproduct",
+    "url": "https://www.reddit.com/r/Plugyourproduct",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-coupons",
+    "name": "r/coupons",
+    "url": "https://www.reddit.com/r/coupons",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-growmybusiness",
+    "name": "r/GrowMyBusiness",
+    "url": "https://www.reddit.com/r/GrowMyBusiness",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-growthhacking",
+    "name": "r/GrowthHacking",
+    "url": "https://www.reddit.com/r/GrowthHacking",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-alphaandbetausers",
+    "name": "r/alphaandbetausers",
+    "url": "https://www.reddit.com/r/alphaandbetausers",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-indiebiz",
+    "name": "r/indiebiz",
+    "url": "https://www.reddit.com/r/indiebiz",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-startup",
+    "name": "r/startup",
+    "url": "https://www.reddit.com/r/startup",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-roastmystartup",
+    "name": "r/Roastmystartup",
+    "url": "https://www.reddit.com/r/roastmystartup",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-sweatystartup",
+    "name": "r/sweatystartup",
+    "url": "https://www.reddit.com/r/sweatystartup",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-smallbusiness",
+    "name": "r/SmallBusiness",
+    "url": "https://www.reddit.com/r/SmallBusiness",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-startups",
+    "name": "r/Startups",
+    "url": "https://www.reddit.com/r/Startups",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-advancedentrepreneur",
+    "name": "r/advancedentrepreneur",
+    "url": "https://www.reddit.com/r/advancedentrepreneur",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-thesidehustle",
+    "name": "/r/thesidehustle/",
+    "url": "https://www.reddit.com/r/thesidehustle",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-startups-promotion",
+    "name": "r/startups_promotion/",
+    "url": "https://www.reddit.com/r/startups_promotion",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-entrepreneurridealong",
+    "name": "r/EntrepreneurRideAlong/",
+    "url": "https://www.reddit.com/r/EntrepreneurRideAlong",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-madethis",
+    "name": "r/MadeThis",
+    "url": "https://www.reddit.com/r/MadeThis",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-venturecapital",
+    "name": "r/VentureCapital",
+    "url": "https://www.reddit.com/r/VentureCapital",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-venturedcapital",
+    "name": "r/VenturedCapital",
+    "url": "https://www.reddit.com/r/VenturedCapital",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-crowdfunding",
+    "name": "r/Crowdfunding",
+    "url": "https://www.reddit.com/r/Crowdfunding",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-kickstarter",
+    "name": "r/Kickstarter",
+    "url": "https://www.reddit.com/r/Kickstarter",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-hwstartups",
+    "name": "r/HWStartups",
+    "url": "https://www.reddit.com/r/HWStartups",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-ladybusiness",
+    "name": "r/LadyBusiness",
+    "url": "https://www.reddit.com/r/LadyBusiness",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-streetwearstartup",
+    "name": "r/streetwearstartup",
+    "url": "https://www.reddit.com/r/streetwearstartup",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-startup-resources",
+    "name": "r/startup_resources",
+    "url": "https://www.reddit.com/r/startup_resources",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-businessideas",
+    "name": "r/Businessideas",
+    "url": "https://www.reddit.com/r/Businessideas",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-business-ideas",
+    "name": "r/Business_Ideas",
+    "url": "https://www.reddit.com/r/Business_Ideas",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-accountingdepartment",
+    "name": "r/AccountingDepartment",
+    "url": "https://www.reddit.com/r/AccountingDepartment",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-restaurateur",
+    "name": "r/Restaurateur",
+    "url": "https://www.reddit.com/r/Restaurateur",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-retail",
+    "name": "r/Retail",
+    "url": "https://www.reddit.com/r/Retail",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-rantsfromretail",
+    "name": "r/RantsFromRetail",
+    "url": "https://www.reddit.com/r/RantsFromRetail",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-ecommerce",
+    "name": "r/eCommerce",
+    "url": "https://www.reddit.com/r/eCommerce",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "r-nocodesaas",
+    "name": "r/NoCodeSaaS/",
+    "url": "https://www.reddit.com/r/NoCodeSaaS",
+    "description": "Sub Reddit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "angellist",
+    "name": "AngelList",
+    "url": "https://www.angellist.com/",
+    "description": "If you need funds to raise funding for your startup, Angellist is a great platform to build a community that will help you get seed funding.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "signupfirst",
+    "name": "SignUpFirst",
+    "url": "https://www.startupranking.com/signupfirst",
+    "description": "SignUpFirst is a unique platform unlike other out there and taps into the growth hacking practice of referral marketing.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "slate-technology",
+    "name": "Slate Technology",
+    "url": "http://www.slate.com/",
+    "description": "Technology news and commentary. Procrastinate better.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "venture-village",
+    "name": "Venture Village",
+    "url": "http://venturevillage.eu/",
+    "description": "German startup industry news site.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "forbes-technology",
+    "name": "Forbes Technology",
+    "url": "http://www.forbes.com/technology/",
+    "description": "Tech news and insights from Forbes.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "guardian-technology",
+    "name": "Guardian Technology",
+    "url": "http://www.theguardian.com/uk/technology",
+    "description": "News & features about the internet and technology.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "wired",
+    "name": "Wired",
+    "url": "http://www.wired.com/",
+    "description": "Get in-depth coverage of current and future trends in technology.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "techradar",
+    "name": "TechRadar",
+    "url": "https://www.techradar.com/how-to/how-to-pitch-your-ideas-to-techradar",
+    "description": "Consumer technology news and reviews.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "fastcompany",
+    "name": "Fastcompany",
+    "url": "http://www.fastcompany.com/",
+    "description": "Inspiring readers to think beyond traditional boundaries.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-register-uk",
+    "name": "The Register UK",
+    "url": "http://www.theregister.co.uk/",
+    "description": "Science and technology news for the world.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "tech-in-asia",
+    "name": "Tech in Asia",
+    "url": "https://www.techinasia.com/",
+    "description": "Bringing Asia’s tech and startup news to the world.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "iamwire",
+    "name": "iamwire",
+    "url": "http://www.iamwire.com/",
+    "description": "Leading source of information on digital business, technology.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "new-startups",
+    "name": "New-Startups",
+    "url": "http://www.new-startups.com/",
+    "description": "Showcasing the brightest new startup ideas.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "venturebeat-profiles",
+    "name": "VentureBeat Profiles",
+    "url": "https://www.vbprofiles.com/",
+    "description": "You can add your company there and get the latest updates on recent trends to plan your business accordingly.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "startupbeat",
+    "name": "Startupbeat",
+    "url": "http://startupbeat.com/",
+    "description": "Featuring startup pitches, success stories, & funding news.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mactrast",
+    "name": "Mactrast",
+    "url": "http://www.mactrast.com/",
+    "description": "News site providing users with up to date news on all things Mac.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "iphone-life",
+    "name": "iphone Life",
+    "url": "http://www.iphonelife.com/",
+    "description": "Magazine listing iPhone & iPad related stories.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "killer-app-review",
+    "name": "Killer App Review",
+    "url": "http://www.killerappreview.com/",
+    "description": "Showcases the best apps for iOS and OS X.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mac-stories",
+    "name": "Mac Stories",
+    "url": "http://www.macstories.net/",
+    "description": "Weblog about iOS & OS X news, app reviews, and stories",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "app-shopper",
+    "name": "App shopper",
+    "url": "http://appshopper.com/",
+    "description": "latest iPhone, iPad, Mac app updates, price changes, & reviews.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "maclife",
+    "name": "Maclife",
+    "url": "http://www.maclife.com/",
+    "description": "Lovably dorky Mac, iPod, iPhone, and iPad magazine.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "appbite",
+    "name": "Appbite",
+    "url": "http://www.appbite.com/",
+    "description": "Latest in iPad, iPod, iPhone apps, Apple News, Developer profiles.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "razorianfly",
+    "name": "Razorianfly",
+    "url": "http://razorianfly.com/",
+    "description": "Apple and Mobile Related Reporting.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "apple-n-apps",
+    "name": "Apple n Apps",
+    "url": "http://applenapps.com/",
+    "description": "offers most current, critical, concise & consistent app reviews.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "148-apps",
+    "name": "148 Apps",
+    "url": "http://www.148apps.com/",
+    "description": "offers news, recommendations, & reviews on iOS application.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "apple-insider",
+    "name": "Apple Insider",
+    "url": "http://appleinsider.com/",
+    "description": "Rumors and news on everything apple",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "macworld",
+    "name": "Macworld",
+    "url": "http://www.macworld.co.uk/",
+    "description": "Apple, Mac, iPhone & iPad news, reviews, tutorials, videos, etc.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "imore",
+    "name": "imore",
+    "url": "http://www.imore.com/",
+    "description": "Expanding your Apple universe with expert analysis, how-tos, etc.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "superb-crew",
+    "name": "Superb Crew",
+    "url": "http://www.superbcrew.com/",
+    "description": "Website covering technology and internet startups.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "techli",
+    "name": "Techli:",
+    "url": "http://techli.com/",
+    "description": "Publishes tech news and opinions from emerging startup hubs.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-tech-block",
+    "name": "The Tech Block",
+    "url": "http://thetechblock.com/",
+    "description": "The Best Tech Reads From Around The Web.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "redmondpie",
+    "name": "Redmondpie",
+    "url": "http://www.redmondpie.com/",
+    "description": "Covering tech startups.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "crazy-about-starup",
+    "name": "Crazy About Starup",
+    "url": "http://crazyaboutstartups.com/",
+    "description": "We are crazy about startups… Are you??",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "ask-your-android",
+    "name": "Ask Your Android:",
+    "url": "http://www.askyourandroid.com/",
+    "description": "In-Depth Android App Reviews.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "android-apps-review",
+    "name": "Android Apps Review",
+    "url": "http://www.androidappsreview.com/",
+    "description": "Best Android Apps Reviews.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "android-rundown",
+    "name": "Android Rundown",
+    "url": "http://www.androidrundown.com/",
+    "description": "Giving you the rundown on Android games and apps.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "androidpit",
+    "name": "Androidpit",
+    "url": "https://www.androidpit.com/",
+    "description": "Source for Android smartphone news, reviews, apps, tips + tricks.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "android-police",
+    "name": "Android Police",
+    "url": "http://www.androidpolice.com/",
+    "description": "News & reviews of Android hardware and software.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "talkandroid",
+    "name": "Talkandroid",
+    "url": "http://www.talkandroid.com/",
+    "description": "Latest Android news, applications, interviews and rumours.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "android-authority",
+    "name": "Android Authority",
+    "url": "http://androidauthority.com/",
+    "description": "Blog dedicated to providing expert tips, news, reviews on Android Phones, Apps, Android Tablet, Rooting & Howtos.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "touch-my-apps",
+    "name": "Touch my Apps",
+    "url": "http://www.touchmyapps.com/",
+    "description": "All Things iPhone and iPad for those who like to Touch!",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "apps-and-hats",
+    "name": "Apps and Hats",
+    "url": "http://www.appsandhats.com/",
+    "description": "Quirky iPhone app review show.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "pocket-full-of-apps",
+    "name": "Pocket full of Apps",
+    "url": "http://pocketfullofapps.com/",
+    "description": "iOS news, reviews, giveaways, and more in your Pocket.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "touch-arcade-com",
+    "name": "Touch Arcade.com",
+    "url": "http://toucharcade.com/",
+    "description": "Keeping you in touch with the latest in iOS gaming.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "free-apps-arcade",
+    "name": "Free Apps Arcade",
+    "url": "http://freeappsarcade.com/",
+    "description": "Bringing you a new free app every day.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "ifanzine",
+    "name": "ifanzine",
+    "url": "http://ifanzine.com/",
+    "description": "Honest and in-depth reviews of the latest & greatest iOS games.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "life-in-lofi",
+    "name": "Life in lofi",
+    "url": "http://lifeinlofi.com/",
+    "description": "Featuring news, reviews, and iPhoneography showcases.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "netted",
+    "name": "Netted",
+    "url": "https://www.netted.net/",
+    "description": "As a subscriber to Netted’s daily email, you’ll be the first to hear about indispensable new apps, products, and services that make life easier. Basically, it features new product/app daily",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "remote-tools",
+    "name": "Remote Tools",
+    "url": "https://remote.tools/",
+    "description": "Remote Tools has the largest remote work community and features remote-first products. There’s a voting system wherein top products each week are featured in the newsletter to 5000+ subscribers.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "techcrunch",
+    "name": "TechCrunch",
+    "url": "http://techcrunch.com/tips/",
+    "description": "The chances of you getting covered through this are very rare but it may work if you can give some spin to your sales pitch.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mashable",
+    "name": "Mashable",
+    "url": "https://mashable.com/",
+    "description": "Mashable often covers consumer-based startups directories",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "makeuseof",
+    "name": "MakeUseOf",
+    "url": "http://www.makeuseof.com/",
+    "description": "MakeUseOf is a technology website, focused on bridging the connection between users, computers, devices and the Internet through education.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "business-and-entrepreneurship-ideas-combating-unemployment",
+    "name": "Business And Entrepreneurship Ideas – Combating Unemployment",
+    "url": "https://www.facebook.com/groups/512513202898373",
+    "description": "This group has been created to discuss various entrepreneurial ideas that anyone could start to earn some extra income or even use as a primary source of income.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-rising-tide-society",
+    "name": "The Rising Tide Society",
+    "url": "https://www.facebook.com/groups/therisingtidesociety/",
+    "description": "The group is dedicated to “educating and empowering creative entrepreneurs to thrive in the spirit of community over competition,” and for members to “engage in healthy, robust conversations about business-related topics.”",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneur",
+    "name": "Entrepreneur",
+    "url": "https://www.facebook.com/groups/Entrepreneurstory/",
+    "description": "This entrepreneurship group is for those people who “Dare to be different“. The most obvious form of entrepreneurship is that of starting new businesses.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs-startup-business-association-of-new-york",
+    "name": "Entrepreneurs, Startup & Business Association of New York",
+    "url": "https://www.facebook.com/groups/NYCESN/",
+    "description": "A place for all who are looking for co-founders, partners, coaches, or core team members for their start-up.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "successful-female-entrepreneurs",
+    "name": "Successful Female Entrepreneurs",
+    "url": "https://www.facebook.com/groups/successfulfemaleentrepreneurs/",
+    "description": "This is a group for female entrepreneurs looking for a networking entrepreneur community of ambitious women.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "global-entrepreneurs-connect-fellows-international",
+    "name": "Global Entrepreneurs Connect Fellows International",
+    "url": "https://www.facebook.com/groups/rccgent/",
+    "description": "This is an entrepreneurs group for promoting your businesses, celebrating the entrepreneurial spirit, and sharing entrepreneur stories.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "global-entrepreneurs",
+    "name": "Global Entrepreneurs",
+    "url": "https://www.facebook.com/groups/754292988056788/",
+    "description": "Join this entrepreneurs group if you are in need of different tips and/or to advertise your business, service, or product.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "london-entrepreneurs-and-startup-network",
+    "name": "London Entrepreneurs and Startup Network",
+    "url": "https://www.facebook.com/groups/LONSONESN/",
+    "description": "This group is for those just starting out in the world of business, as well as those working on business number one-hundred.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs-2",
+    "name": "Entrepreneurs",
+    "url": "https://www.facebook.com/groups/entrepreneursonline/",
+    "description": "This entrepreneurs group is a dynamic, global network made of more than just business owners.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs-club",
+    "name": "Entrepreneurs Club",
+    "url": "https://www.facebook.com/groups/530833123782660/",
+    "description": "Facebook group for Entrepreneur",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "women-helping-women-entrepreneurs",
+    "name": "Women Helping Women Entrepreneurs",
+    "url": "https://www.facebook.com/groups/womenbizowners/",
+    "description": "Facebook group for Entrepreneur",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "millennial-entrepreneur-community",
+    "name": "Millennial Entrepreneur Community",
+    "url": "https://www.facebook.com/groups/7daytrepchallenge/",
+    "description": "Facebook group for Entrepreneur",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "millionaire-mindset-entrepreneurs-club",
+    "name": "Millionaire Mindset | Entrepreneurs Club",
+    "url": "https://www.facebook.com/groups/bizeducator/",
+    "description": "Facebook group for Entrepreneurs",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs-worldwide",
+    "name": "Entrepreneurs Worldwide",
+    "url": "https://www.facebook.com/groups/usahawannetworkmarketing/",
+    "description": "Facebook group for Entrepreneurs",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs-and-start-ups",
+    "name": "Entrepreneurs and Start-Ups",
+    "url": "https://www.facebook.com/groups/BOESU/",
+    "description": "Tekpon is a SaaS marketplace",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneurs-only",
+    "name": "Entrepreneurs Only",
+    "url": "https://www.facebook.com/groups/entrepreneursonly4u/",
+    "description": "Facebook group for Entrpreneurs",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "investing",
+    "name": "Investing",
+    "url": "https://investing.com",
+    "description": "Contact Page: Editorial Guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "fooddive",
+    "name": "Fooddive",
+    "url": "https://www.fooddive.com/",
+    "description": "Contact Page: Submit",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "hackclub",
+    "name": "HackClub",
+    "url": "https://slack.hackclub.com/",
+    "description": "After-school coding club for high schoolers",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "opencontrail",
+    "name": "OpenContrail",
+    "url": "http://slack.opencontrail.org/",
+    "description": "Open-source network virtualization platform for the cloud",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "angularattack",
+    "name": "AngularAttack",
+    "url": "https://www.angularattack.com/slack",
+    "description": "Angular Hackathon community",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "emberjs",
+    "name": "EmberJS",
+    "url": "https://ember-community-slackin.herokuapp.com/",
+    "description": "Open-source JavaScript web framework, based on the Model–view–viewmodel (MVVM) pattern",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "motiondesign",
+    "name": "MotionDesign",
+    "url": "http://hashtagmotiondesign.com/",
+    "description": "Community of designers, animators, illustrators, and all types of digital artists",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "aws",
+    "name": "AWS",
+    "url": "https://www.hamsterpad.com/chat/reinvent2015",
+    "description": "Community of Amazon Web Services users around AWS event",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "tutorful",
+    "name": "Tutorful",
+    "url": "https://tutorful.com",
+    "description": "Contact Page: Become A Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "meteor-chef",
+    "name": "Meteor Chef",
+    "url": "http://slack.themeteorchef.com/",
+    "description": "JavaScript web framework written using Node.js",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "smaillbiz",
+    "name": "Smaillbiz",
+    "url": "http://hashtagsmallbiz.com/",
+    "description": "Small and medium business talks",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "saveur",
+    "name": "Saveur",
+    "url": "https://www.saveur.com/",
+    "description": "Contact Page: Guidelines/Submission",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "nocode",
+    "name": "Nocode",
+    "url": "https://twitter.com/i/communities/1471364264388669440",
+    "description": "Twitter community for nocoders",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "coschedule",
+    "name": "CoSchedule",
+    "url": "https://coschedule.com/blog/write-for-us",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "zewo",
+    "name": "Zewo",
+    "url": "http://slack.zewo.io/",
+    "description": "Open source libraries in Swift for modern server software",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "smallbizclub",
+    "name": "SmallBizClub",
+    "url": "https://smallbizclub.com",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-pie-news",
+    "name": "The Pie News",
+    "url": "https://thepienews.com/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "getresponse",
+    "name": "Getresponse",
+    "url": "https://getresponse.com",
+    "description": "Getresponse is a popular lead automation tool. Its blog is read by almost 9 million readers every month. Contact Page: Write For Us",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "go-abroad",
+    "name": "Go Abroad",
+    "url": "https://goabroad.com",
+    "description": "Contact Page: Become a Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "hostel-bookers",
+    "name": "Hostel Bookers",
+    "url": "https://hostelbookers.com",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "python-developers",
+    "name": "Python Developers",
+    "url": "https://pythondevelopers.herokuapp.com/",
+    "description": "Python community",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "lifehacks",
+    "name": "Lifehacks",
+    "url": "https://lifehacks.com",
+    "description": "Contact Page: Contribute",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "a-frame",
+    "name": "A-Frame",
+    "url": "https://aframevr-slack.herokuapp.com/",
+    "description": "Open-source framework for creating WebVR experiences with HTML",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "elephant-journal",
+    "name": "Elephant Journal",
+    "url": "https://www.elephantjournal.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "techlila",
+    "name": "TechLila",
+    "url": "https://techlila.com",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "creately",
+    "name": "Creately",
+    "url": "https://creately.com",
+    "description": "Contact Page: Contact",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "under-construction-page",
+    "name": "UNDER CONSTRUCTION PAGE",
+    "url": "https://underconstructionpage.com/",
+    "description": "Contact page : Contact us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "android-united",
+    "name": "Android United",
+    "url": "http://android-united.community/",
+    "description": "Community of professional Android developers",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "monax-library",
+    "name": "Monax Library",
+    "url": "https://monax.io/2016/08/08/the-marmot-den-open-for-business/",
+    "description": "Monax provide a macro to create optimizing Monads and their syntactic sugar",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "cloud-native-computing-foundation",
+    "name": "Cloud Native Computing Foundation",
+    "url": "https://slack.cncf.io/",
+    "description": "Linus Torvalds (Linux) foundation",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "kumu-io",
+    "name": "kumu. io",
+    "url": "https://kumu.io/",
+    "description": "Data visualization platform",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "google-cloud-platform-community",
+    "name": "Google Cloud Platform Community",
+    "url": "https://gcp-slack.appspot.com/",
+    "description": "GCP lets you build and host applications, store and analyze data on Google’s scalable infrastructure",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "startup-chat",
+    "name": "Startup Chat",
+    "url": "http://startupfoundation.co/chat/",
+    "description": "One of the largest and most vibrant startup community on Slack. Paid membership",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mookychick",
+    "name": "Mookychick",
+    "url": "https://mookychick.com",
+    "description": "Contact Page: Submission",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "microsoft-dev-chat",
+    "name": "Microsoft Dev Chat",
+    "url": "http://msdev.chat/",
+    "description": "For developers working with Microsoft technologies",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "startupresources-io",
+    "name": "startupresources.io",
+    "url": "https://startupresources.io/",
+    "description": "Curated lists of the best startup tools and the startup community",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "startup-community",
+    "name": "Startup Community",
+    "url": "https://twitter.com/i/communities/1471580197908586507",
+    "description": "Twitter community for startup",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "sheswanderful",
+    "name": "Sheswanderful",
+    "url": "https://sheswanderful.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "cafemom",
+    "name": "Cafemom",
+    "url": "https://cafemom.com",
+    "description": "Contact Page: Submit A Story",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "itechcode",
+    "name": "iTechCode",
+    "url": "https://itechcode.com",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "making-different",
+    "name": "Making Different",
+    "url": "https://www.makingdifferent.com/",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "vuejs",
+    "name": "VueJS",
+    "url": "https://vueslack.com/",
+    "description": "MVVM for building interactive interfaces",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "arizona-state-university",
+    "name": "Arizona State University",
+    "url": "https://www.asu.edu/",
+    "description": "Contact Page: Write For us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "beezzly",
+    "name": "Beezzly",
+    "url": "https://beezzly.com",
+    "description": "Contact Page: Become a Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "open-swift",
+    "name": "Open Swift",
+    "url": "http://slack.swiftx.io/",
+    "description": "Swift Group",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "django-developers",
+    "name": "Django Developers",
+    "url": "http://django-developers.herokuapp.com/",
+    "description": "Web framework",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "hongkiat",
+    "name": "Hongkiat",
+    "url": "https://hongkiat.com",
+    "description": "Contact Page: Become A Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "babeljs",
+    "name": "BabelJS",
+    "url": "https://slack.babeljs.io/",
+    "description": "Compiler for writing next generation JavaScript community",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "cutehr",
+    "name": "CuteHR",
+    "url": "https://cutehr.com",
+    "description": "Contact Page: Guest Post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "platform-sh",
+    "name": "Platform.sh",
+    "url": "https://platform.sh",
+    "description": "Continuous deployment cloud hosting",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "pouchdb",
+    "name": "PouchDB",
+    "url": "http://slack.pouchdb.com/",
+    "description": "Open-source JavaScript database inspired by Apache CouchDB community",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "borojs",
+    "name": "BoroJS",
+    "url": "http://slack.borojs.com/",
+    "description": "Conferences for the JavaScript community",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "venturebeat",
+    "name": "VentureBeat",
+    "url": "https://venturebeat.com",
+    "description": "Contact Page: Guest Post Submissions",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "deasilex-com",
+    "name": "deasilex.com",
+    "url": "https://deasilex.com",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "gophers",
+    "name": "Gophers",
+    "url": "https://gophersinvite.herokuapp.com/",
+    "description": "Programming language Go",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "edgejs",
+    "name": "EdgeJS",
+    "url": "https://webtask.it.auth0.com/api/run/tjanczuk/edgejs-slack-invite",
+    "description": "Edge.js communityAngularJS/ n/aJavaScript framework",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "money-saving-mom",
+    "name": "Money Saving Mom",
+    "url": "https://moneysavingmom.com/",
+    "description": "Contact Page: Submit a guest Post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "northcutt",
+    "name": "Northcutt",
+    "url": "https://northcutt.com/guest-editorial-policies/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "forbes",
+    "name": "Forbes",
+    "url": "https://forbes.com",
+    "description": "Contact Page: Contact",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "collabhub",
+    "name": "CollabHub",
+    "url": "http://collabhub.techjobs.me/",
+    "description": "Find partners and teammates for your startup",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "social-media-examiner",
+    "name": "Social Media Examiner",
+    "url": "https://www.socialmediaexaminer.com/writers/",
+    "description": "Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "tricky-enough",
+    "name": "Tricky Enough",
+    "url": "https://www.trickyenough.com/write-for-us/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "frontend-developers",
+    "name": "Frontend Developers",
+    "url": "http://frontenddevelopers.org/",
+    "description": "Frontend global scene",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mother-earth-living",
+    "name": "Mother Earth Living",
+    "url": "https://www.motherearthliving.com/",
+    "description": "Contact Page: Submission",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-sits-girls",
+    "name": "The SITS Girls",
+    "url": "https://www.thesitsgirls.com/submit-blog-post-get-featured/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "money-mini-blog",
+    "name": "Money Mini Blog",
+    "url": "https://moneyminiblog.com/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "edutopia",
+    "name": "Edutopia",
+    "url": "https://edutopia.com",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "saas-comunity",
+    "name": "SaaS Comunity",
+    "url": "http://saasalliance.com/",
+    "description": "SaaS founders & professionals",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "spec-network",
+    "name": "Spec Network",
+    "url": "https://spec.fm/",
+    "description": "Chat with community of 5,000+ designers and developers",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "t-nation",
+    "name": "T Nation.",
+    "url": "https://www.t-nation.com/",
+    "description": "Contact Page: Contribute",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "launch",
+    "name": "Launch",
+    "url": "https://launch.chat/",
+    "description": "Community of like-minded entrepreneurs, designers, developers, & makers",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "health-line",
+    "name": "Health Line",
+    "url": "https://healthline.com",
+    "description": "Contact Page: Submit Guest Post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "keyanalyzer",
+    "name": "Keyanalyzer",
+    "url": "https://www.keyanalyzer.com/submit-guest-posts/",
+    "description": "Contact Page: Submit Post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "health-resource-4u",
+    "name": "Health Resource 4u",
+    "url": "https://www.healthresource4u.com/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "ansible-network",
+    "name": "Ansible Network",
+    "url": "http://www.ansiblenetwork.org/",
+    "description": "Cross-company SMB communications based on Slack",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "cosmobc",
+    "name": "CosmoBC",
+    "url": "https://cosmobc.com/",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "todays-mama",
+    "name": "Todays Mama",
+    "url": "https://todaysmama.com",
+    "description": "Contact Page: Contributor",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mindtheproduct",
+    "name": "MindTheProduct",
+    "url": "http://slack.mindtheproduct.com/",
+    "description": "International product community. A good one!",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "microsoft-azure",
+    "name": "Microsoft Azure",
+    "url": "https://www.hamsterpad.com/chat/azured",
+    "description": "All aspects of Microsoft Azure, ask questions and get answers",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "baby-center",
+    "name": "Baby Center",
+    "url": "https://babycenter.com",
+    "description": "Contact Page: Contact",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "hubspot",
+    "name": "HubSpot",
+    "url": "https://hubspot.com",
+    "description": "With more than 32 million monthly visits and Domain authority of 92, HubSpot is the perfect place to guest post for free. Contact Page: Guest Blogging Guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "wp-newsify",
+    "name": "WP Newsify",
+    "url": "https://wpnewsify.com/",
+    "description": "Contact page : Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "wp-sauce",
+    "name": "WP Sauce",
+    "url": "https://wpsauce.com/",
+    "description": "Contact page : Guest post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "elearn-magazine",
+    "name": "eLearn Magazine",
+    "url": "https://elearnmag.acm.org/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "money-crashers",
+    "name": "Money Crashers",
+    "url": "https://www.moneycrashers.com/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "stamplay",
+    "name": "Stamplay",
+    "url": "https://slackinvites.stamplayapp.com/",
+    "description": "Advanced platform to build with APIs",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "bizglide",
+    "name": "Bizglide",
+    "url": "https://bizglide.in/write-for-us.php",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "addicted-2-success",
+    "name": "Addicted 2 Success",
+    "url": "https://addicted2success.com/",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "craft-gossip",
+    "name": "Craft Gossip",
+    "url": "https://craftgossip.com",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "node-js",
+    "name": "Node.js",
+    "url": "http://nodeslackers.io/",
+    "description": "Runtime environment for server-side Web applications",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "entrepreneur-2",
+    "name": "Entrepreneur",
+    "url": "https://entrepreneur.com",
+    "description": "Contact Page: Contact Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "wise-bread",
+    "name": "Wise Bread",
+    "url": "https://wisebread.com",
+    "description": "Travel & Tourism Blogs Free Guest Post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "trello-community-on-slack",
+    "name": "Trello Community on Slack",
+    "url": "http://info.trello.com/community/",
+    "description": "The Trello community on Slack is a way to share advice, ask questions and connect with each other in meaningful ways.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "techmod",
+    "name": "Techmod",
+    "url": "https://techmod.com",
+    "description": "Contact Page: Submit a Guest Post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "search-engine-people",
+    "name": "Search Engine People",
+    "url": "https://www.searchenginepeople.com/blog",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "zeit-co",
+    "name": "zeit.co",
+    "url": "https://zeit.chat/",
+    "description": "Cloud deployment service and free global DNS",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "pole-position-marketing",
+    "name": "Pole Position Marketing",
+    "url": "https://www.polepositionmarketing.com/emp/write-for-us/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "gophers-community",
+    "name": "Gophers Community",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLScNsNXbz2SCLH5hVNoZS0C70nPAXv730SW9F3K1g6iVvlcUTg/viewform?fbzx=4754263898376949596#start=invite",
+    "description": "Gophers clan",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "scotch-io",
+    "name": "Scotch.io",
+    "url": "https://scotch.io",
+    "description": "Developers bringing fire to the people",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "reindex",
+    "name": "Reindex",
+    "url": "http://slack.reindex.io/",
+    "description": "Instant GraphQL backend for React apps",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "swift-lang",
+    "name": "Swift-lang",
+    "url": "http://swift-lang.schwa.io/",
+    "description": "Programming language community",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "food-matters",
+    "name": "Food Matters",
+    "url": "https://www.foodmatters.com/",
+    "description": "Contact Page: Contribute",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "startupbros-blog",
+    "name": "StartupBros Blog",
+    "url": "https://startupbros.com",
+    "description": "Contact Page: Become A Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "outbrain",
+    "name": "Outbrain",
+    "url": "https://www.outbrain.com/",
+    "description": "Contact Page: blogging guideline",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "techwalls",
+    "name": "Techwalls",
+    "url": "https://techwalls.com",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "biggerpockets",
+    "name": "Biggerpockets",
+    "url": "https://biggerpockets.com",
+    "description": "Contact Page: Contact Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "iosstack-friends",
+    "name": "iosstack-friends",
+    "url": "https://iosstack-friends.signup.team/",
+    "description": "The App Guy Podcast",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "craftbits",
+    "name": "Craftbits",
+    "url": "https://craftbits.com",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "blissfully-domestic",
+    "name": "Blissfully Domestic",
+    "url": "http://blissfullydomestic.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "wc",
+    "name": "WВC",
+    "url": "http://wdc-slack-inviter.mybluemix.net/",
+    "description": "IBM Watson Developer Community",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mamamia",
+    "name": "Mamamia",
+    "url": "https://mamamia.com",
+    "description": "Contact Page: Submissions",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "cloud-foundry",
+    "name": "Cloud Foundry",
+    "url": "https://slack.cloudfoundry.org/",
+    "description": "Platform for cloud applications",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "android-chat",
+    "name": "Android Chat",
+    "url": "https://androidchat.co/",
+    "description": "Place for conversation between developers, idealists, entrepreneurs or geeks",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "oilprice",
+    "name": "Oilprice",
+    "url": "https://oilprice.com",
+    "description": "Contact Page: Write for Oilprice",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mercola",
+    "name": "Mercola",
+    "url": "https://www.mercola.com/",
+    "description": "Contact Page: Submit a Story",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "pick-the-brain",
+    "name": "Pick The Brain",
+    "url": "https://www.pickthebrain.com/blog/",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "open-minded-innovations",
+    "name": "Open Minded Innovations",
+    "url": "http://join.openmindedinnovations.com/",
+    "description": "Collaborative network of entrepreneurs, developers, and makers",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "reactjs",
+    "name": "ReactJS",
+    "url": "https://slack.reactjsnews.com/",
+    "description": "ReactJS News",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-university-of-texas",
+    "name": "The University of Texas",
+    "url": "https://www.utexas.edu/",
+    "description": "Contact Page: Procedure",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "techmaster",
+    "name": "TechMaster",
+    "url": "https://techmasters.chat/",
+    "description": "An online community tying together a diverse and passionate group of technologists, entrepreneurs, and developers from all around the world",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "shilpa-ahuja",
+    "name": "Shilpa Ahuja",
+    "url": "https://shilpaahuja.com/",
+    "description": "Contact Page: Become A Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-master-cleanse",
+    "name": "The Master Cleanse",
+    "url": "https://themastercleanse.com/",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "angularbeers",
+    "name": "AngularBeers",
+    "url": "http://slackin.angularbeers.org/",
+    "description": "AngularJS & Web Technologies, 1840 meetup members",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "themecircle",
+    "name": "ThemeCircle",
+    "url": "https://themecircle.com",
+    "description": "Contact page : write for ThemeCircle",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "socket-io",
+    "name": "Socket.io",
+    "url": "https://socket.io",
+    "description": "JavaScript library for real-time web applications",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "support-driven",
+    "name": "Support Driven",
+    "url": "https://supportdriven.com/support-driven-chat/",
+    "description": "Community for SaaS support professionals",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "data-quest",
+    "name": "Data Quest",
+    "url": "https://www.dataquest.io/chat",
+    "description": "Data science chat",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "psychology-today",
+    "name": "Psychology Today",
+    "url": "https://www.psychologytoday.com/us",
+    "description": "Contact Page: Writers guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "digital-artisans",
+    "name": "Digital Artisans",
+    "url": "http://www.artisans.digital/",
+    "description": "Place where pixel artists, code poets, copywriting wordsmiths and masters of the digital arts can escape the confines of solitude and aid in each others enlightenment",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "data-discourse",
+    "name": "Data Discourse",
+    "url": "https://datadiscourse.herokuapp.com/",
+    "description": "Talks about Big Data",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "hashtagandroid",
+    "name": "HashtagAndroid",
+    "url": "http://www.hashtagandroid.net/",
+    "description": "Chat with other developers and stay up to date with Android",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "additude-magazine",
+    "name": "ADDitude Magazine",
+    "url": "https://www.additudemag.com/",
+    "description": "Contact Page: Guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "shout-me-loud",
+    "name": "Shout Me Loud",
+    "url": "https://www.shoutmeloud.com/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "income-diary",
+    "name": "Income Diary",
+    "url": "https://www.incomediary.com/",
+    "description": "Contact Page: Write for incomediary",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mind-body-green",
+    "name": "Mind Body Green",
+    "url": "https://www.mindbodygreen.com/",
+    "description": "Contact Page: Contribute",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "creative-bloq",
+    "name": "Creative bloq",
+    "url": "https://www.creativebloq.com/",
+    "description": "Contact Page: Become a Contributor",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "infed-org",
+    "name": "Infed.org",
+    "url": "https://infed.org",
+    "description": "Contact Page: Call for contributors",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "hardware-theory",
+    "name": "Hardware Theory",
+    "url": "https://notiontheory.typeform.com/to/ulowZV",
+    "description": "Discuss the latest in IoT, robotics, 3D printing, and everything else hardware",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "inspiration-feed",
+    "name": "Inspiration Feed",
+    "url": "https://inspirationfeed.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "teach-com",
+    "name": "Teach.com",
+    "url": "https://teach.com",
+    "description": "Contact Page: Guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "one-green-planet",
+    "name": "One Green Planet",
+    "url": "https://www.onegreenplanet.org/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "uplabs",
+    "name": "UpLabs",
+    "url": "http://www.uplabs.com/chat",
+    "description": "Web and mobile professionals talk about design, development and provide feedback",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "global-grass-hopper",
+    "name": "Global Grass Hopper",
+    "url": "https://globalgrasshopper.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "amateurpreneur",
+    "name": "Amateurpreneur",
+    "url": "http://amateurpreneur-invite.herokuapp.com/",
+    "description": "Small and medium business and businessmen",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "url": "https://firebase-community.appspot.com/",
+    "description": "Cloud services provider and backend as a service company",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "inc-magazine",
+    "name": "INC Magazine",
+    "url": "https://www.inc.com/",
+    "description": "Contact Page: Contact us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "metalsmith",
+    "name": "Metalsmith",
+    "url": "https://metalsmith-slack.herokuapp.com/",
+    "description": "JavaScript Static Site Generator",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "benchmark",
+    "name": "Benchmark",
+    "url": "https://www.benchmarkemail.com/",
+    "description": "Contact Page: Contact benchmark",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "whrmarketing",
+    "name": "WhrMarketing",
+    "url": "https://www.whrmarketing.com/write-for-us/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "startupnation",
+    "name": "StartupNation",
+    "url": "https://startupnation.com",
+    "description": "Contact Page: Contribute",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "menuism",
+    "name": "Menuism",
+    "url": "https://www.menuism.com/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "machine-learning-group",
+    "name": "Machine Learning Group",
+    "url": "https://machine-learning-group.herokuapp.com/",
+    "description": "Slack community for Machine Learning",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "startup-study-group",
+    "name": "Startup Study Group",
+    "url": "http://startupstudygroup.com/slack/",
+    "description": "Growing community of helpful founders, investors, and advisors.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "femalefounders",
+    "name": "FemaleFounders",
+    "url": "http://hashtagfemalefounders.com/",
+    "description": "Startups founded by Female Founders",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "getting-smart",
+    "name": "Getting Smart",
+    "url": "https://www.gettingsmart.com/",
+    "description": "Contact Page: Submission Guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "tidy-repo",
+    "name": "Tidy Repo",
+    "url": "https://tidyrepo.com/",
+    "description": "Contact Page : Guest post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "dataparis",
+    "name": "Dataparis",
+    "url": "http://datageeks.herokuapp.com/",
+    "description": "For Geeks of Data",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "daily-news",
+    "name": "Daily News",
+    "url": "https://dailynews.com",
+    "description": "Contact Page: Become A Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "wall-street-journal",
+    "name": "Wall Street Journal",
+    "url": "https://www.wsj.com/",
+    "description": "Contact Page: Guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "product-manager-hq",
+    "name": "Product Manager HQ",
+    "url": "https://www.productmanagerhq.com/join-the-community/",
+    "description": "Chat, and learn from the world’s largest Slack product community with people around the world",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "tvos",
+    "name": "tvOS",
+    "url": "http://tvos-developers.github.io/",
+    "description": "Community for developers working on Apple TV apps using UIkit and TVML/TVJS",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "android-app-makers",
+    "name": "Android App Makers",
+    "url": "https://www.hamsterpad.com/chat/androidappmakers",
+    "description": "Free community for android developers",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "build-in-public",
+    "name": "Build In Public",
+    "url": "https://twitter.com/i/communities/1495042358068477955",
+    "description": "Twitter Community if you like to build in public and document you journey.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "ios-developers-hq",
+    "name": "iOS Developers HQ",
+    "url": "https://ios-developers.io/",
+    "description": "Community for iOS developers",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "edreams",
+    "name": "Edreams",
+    "url": "https://www.edreams.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "boarding-area",
+    "name": "Boarding Area",
+    "url": "https://boardingarea.com/",
+    "description": "Contact Page: Become a Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "product-school",
+    "name": "Product School",
+    "url": "https://www.productschool.com/slack-community/",
+    "description": "Product Management courses in San Francisco, Silicon Valley, and New York",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "founded-x",
+    "name": "Founded X",
+    "url": "http://foundedx.com/",
+    "description": "Global community of startup founders",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "fox-nomad",
+    "name": "Fox nomad",
+    "url": "https://foxnomad.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "the-planet-d",
+    "name": "The Planet D",
+    "url": "https://theplanetd.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "b2bmarketing",
+    "name": "B2Bmarketing",
+    "url": "https://www.b2bmarketing.net/en-gb/get-involved",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "indiewire",
+    "name": "Indiewire",
+    "url": "https://indiewire.com",
+    "description": "Contact Page: Contact us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "modern-mom",
+    "name": "Modern Mom",
+    "url": "https://modernmom.com",
+    "description": "Contact Page: Contact Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "content-marketing-institute",
+    "name": "Content Marketing Institute",
+    "url": "https://contentmarketinginstitute.com/blog/blog-guidelines/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "marketingprofs",
+    "name": "MarketingProfs",
+    "url": "https://www.marketingprofs.com/",
+    "description": "Contact Page: Write For Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-foodellers",
+    "name": "The Foodellers",
+    "url": "https://thefoodellers.com/en/",
+    "description": "Contact Page: Become A Blogger",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "kevin-md",
+    "name": "Kevin MD",
+    "url": "https://www.kevinmd.com/",
+    "description": "Contact Page: Submit Guest Post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "product-hunt-slack-community",
+    "name": "Product Hunt Slack Community",
+    "url": "http://www.phglobal.co/",
+    "description": "Official ProductHunt community on Slack",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "digital-gpoint",
+    "name": "Digital Gpoint",
+    "url": "https://www.digitalgpoint.com/submit-your-post-with-us/",
+    "description": "Contact Page: Submit your Post",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "disney-food-blog",
+    "name": "Disney Food Blog",
+    "url": "https://www.disneyfoodblog.com/",
+    "description": "Contact Page: Guest Post Guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "mailjet",
+    "name": "Mailjet",
+    "url": "https://www.mailjet.com/contributor-guidelines/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "george-papatheodorou-blog",
+    "name": "George Papatheodorou Blog",
+    "url": "https://georgepapatheodorou.com/submit-guest-post/",
+    "description": "Contact Page: Write for Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "women-in-technology",
+    "name": "Women in Technology",
+    "url": "http://witchat.github.io/",
+    "description": "Space for women who work in technology to chat and support each other",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "creativetribes",
+    "name": "CreativeTribes",
+    "url": "http://creativetribes.co/",
+    "description": "Group about entrepreneurship and startups, growth hacking, productivity, and business and marketing strategy",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "telescope",
+    "name": "Telescope",
+    "url": "http://slack.telescopeapp.org/",
+    "description": "Open-source app platform built with React and powered by Meteor",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "pragprog",
+    "name": "PragProg",
+    "url": "https://pragprog.com",
+    "description": "Contact Page: Write with us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "life-hacker",
+    "name": "Life Hacker",
+    "url": "https://lifehacker.com",
+    "description": "Contact Page: Contribute",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "the-blog-herald",
+    "name": "The Blog Herald",
+    "url": "https://www.blogherald.com/contact-us/",
+    "description": "Contact Page: Contact Us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "well-being-secrets",
+    "name": "Well-being secrets",
+    "url": "https://www.well-beingsecrets.com/",
+    "description": "Contact Page: Write for us",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "working-mother",
+    "name": "Working Mother",
+    "url": "https://workingmother.com",
+    "description": "Contact Page: Guidelines",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "foundr",
+    "name": "Foundr",
+    "url": "https://foundr.com",
+    "description": "Contact Page: Contributors Form",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "silicon-prairie-tech",
+    "name": "Silicon Prairie Tech",
+    "url": "http://siliconprairietech.com/invite",
+    "description": "Group of chat channels for prairie-based developers, designers, marketers, and other professionals",
+    "submission_pricing": "free",
+    "traffic": null
   }
 ]
