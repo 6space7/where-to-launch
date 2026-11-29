@@ -23,4 +23,4 @@ Use `null` for unavailable values. Set `traffic` to `null` when no traffic data 
 
 ## Sources
 
-Traffic figures are estimates from [Similarweb's Product Hunt report](https://www.similarweb.com/website/producthunt.com/).
+Traffic figures are estimates from Similarweb's reports for [Product Hunt](https://www.similarweb.com/website/producthunt.com/) and [Peerlist](https://www.similarweb.com/website/peerlist.io/).

@@ -15,5 +15,606 @@
         "rank": 5772
       }
     }
+  },
+  {
+    "id": "uneed",
+    "name": "Uneed",
+    "url": "https://www.uneed.best/",
+    "description": "A product launch directory that showcases new software, websites, and digital tools.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "peerlist-launchpad",
+    "name": "Peerlist Launchpad",
+    "url": "https://peerlist.io/launchpad",
+    "description": "A weekly launch platform for makers to showcase projects and get feedback from developers and designers.",
+    "submission_pricing": null,
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://peerlist.io/",
+      "monthly_visits": 439600,
+      "global_rank": 110505,
+      "country_rank": {
+        "country_code": "IN",
+        "rank": 27706
+      }
+    }
+  },
+  {
+    "id": "betalist",
+    "name": "BetaList",
+    "url": "https://betalist.com",
+    "description": "A directory that lets early-stage startups present their products to early adopters.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "microlaunch",
+    "name": "MicroLaunch",
+    "url": "https://microlaunch.net",
+    "description": "A launch platform where makers can showcase technology products and collect community feedback.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "devhunt",
+    "name": "DevHunt",
+    "url": "https://devhunt.org",
+    "description": "A launch platform and directory for developer tools.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "fazier",
+    "name": "Fazier",
+    "url": "https://fazier.com",
+    "description": "A product launch directory with daily listings for new digital products.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "tinylaunch",
+    "name": "TinyLaunch",
+    "url": "https://www.tinylaunch.com/",
+    "description": "A launch directory for products built by indie makers and small teams.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "smol-launch",
+    "name": "Smol Launch",
+    "url": "https://smollaunch.com",
+    "description": "A launch directory for small products and side projects.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "aura",
+    "name": "Aura++",
+    "url": "https://auraplusplus.com",
+    "description": "A launch directory for startups, software, and digital products.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "earlyhunt",
+    "name": "EarlyHunt",
+    "url": "https://earlyhunt.com/submit",
+    "description": "A directory where makers can submit new digital products for early visibility.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "launchaf",
+    "name": "LaunchAF",
+    "url": "https://launchaf.com",
+    "description": "A directory where founders can submit products for community discovery.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "sidehunt",
+    "name": "Sidehunt",
+    "url": "https://sidehunt.io/",
+    "description": "A place to showcase side projects and discover products made by independent builders.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "peerpush",
+    "name": "PeerPush",
+    "url": "https://peerpush.com",
+    "description": "A launch directory for software products and indie projects.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "indieneed",
+    "name": "IndieNeed",
+    "url": "https://indieneed.com",
+    "description": "A directory where independent makers can list and promote their products.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "launchranked",
+    "name": "LaunchRanked",
+    "url": "https://launchranked.com",
+    "description": "A product launch platform where founders submit projects for community voting and discovery.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "launchit",
+    "name": "Launchit",
+    "url": "https://launchit.site",
+    "description": "A showcase for new products, indie projects, and startups.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "indietools",
+    "name": "IndieTools",
+    "url": "https://www.indietools.app/",
+    "description": "A directory for tools built by independent makers.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "pitchwall",
+    "name": "PitchWall",
+    "url": "https://pitchwall.co/",
+    "description": "A directory where makers can submit AI products for discovery.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "launching-next",
+    "name": "Launching Next",
+    "url": "https://www.launchingnext.com/",
+    "description": "A directory for new startups and products.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "startupbase",
+    "name": "StartupBase",
+    "url": "https://startupbase.io",
+    "description": "A directory of launches from founders and indie makers.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "startup-buffer",
+    "name": "Startup Buffer",
+    "url": "https://startupbuffer.com",
+    "description": "A startup directory that accepts product submissions.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "open-launch",
+    "name": "Open Launch",
+    "url": "https://open-launch.com",
+    "description": "A product launch platform for makers to present their projects.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "alternativeto",
+    "name": "AlternativeTo",
+    "url": "https://alternativeto.net",
+    "description": "A crowdsourced software directory where contributors can add apps and suggest alternatives.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "saashub",
+    "name": "SaaSHub",
+    "url": "https://www.saashub.com/",
+    "description": "A software directory where vendors can list products and reach people comparing alternatives.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "g2",
+    "name": "G2",
+    "url": "https://www.g2.com/",
+    "description": "A business software review site where vendors can create and claim public product profiles.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "capterra",
+    "name": "Capterra",
+    "url": "https://capterra.com",
+    "description": "A software discovery and comparison directory with vendor listings.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "getapp",
+    "name": "GetApp",
+    "url": "https://getapp.com",
+    "description": "A business software comparison directory where vendors can list products.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "software-advice",
+    "name": "Software Advice",
+    "url": "https://softwareadvice.com",
+    "description": "A business software directory where vendors can list products for buyers comparing options.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "sourceforge",
+    "name": "SourceForge",
+    "url": "https://sourceforge.net",
+    "description": "A directory where software vendors and open-source projects can publish public listings.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "trustradius",
+    "name": "TrustRadius",
+    "url": "https://www.trustradius.com/",
+    "description": "A business technology review platform that publishes software vendor and product profiles.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "crozdesk",
+    "name": "Crozdesk",
+    "url": "https://crozdesk.com",
+    "description": "A business software comparison site where vendors can list products.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "saasworthy",
+    "name": "SaaSworthy",
+    "url": "https://saasworthy.com",
+    "description": "A SaaS discovery and comparison directory with software vendor listings.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "saasgenius",
+    "name": "SaaSGenius",
+    "url": "https://saasgenius.com",
+    "description": "A SaaS directory that accepts paid product listings.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "softwaresuggest",
+    "name": "SoftwareSuggest",
+    "url": "https://softwaresuggest.com",
+    "description": "A business software discovery platform where vendors can list products.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "goodfirms",
+    "name": "GoodFirms",
+    "url": "https://goodfirms.co",
+    "description": "A directory that accepts business software and service provider listings.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "stackshare",
+    "name": "StackShare",
+    "url": "https://stackshare.io",
+    "description": "A developer tool directory where vendors can add products used in technology stacks.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "saas-cubes",
+    "name": "SaaS Cubes",
+    "url": "https://saascubes.com",
+    "description": "A directory that accepts submissions for SaaS products.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "direct2app",
+    "name": "Direct2App",
+    "url": "https://www.direct2app.com/",
+    "description": "A directory where software makers can list applications and digital products.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "b2b-stack",
+    "name": "B2B Stack",
+    "url": "https://b2bstack.com.br",
+    "description": "A Brazilian business software marketplace where vendors can list products.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "confettisaas",
+    "name": "ConfettiSaaS",
+    "url": "https://confettisaas.com",
+    "description": "A directory where makers can submit SaaS products for discovery.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "uno-directory",
+    "name": "Uno Directory",
+    "url": "https://uno.directory",
+    "description": "A directory where makers can submit software and online tools.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "nachonacho",
+    "name": "NachoNacho",
+    "url": "https://nachonacho.com/seller",
+    "description": "A SaaS marketplace where vendors can list products for business buyers.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "hacker-news-show-hn",
+    "name": "Hacker News (Show HN)",
+    "url": "https://news.ycombinator.com/show",
+    "description": "A Hacker News submission format for sharing a project people can try and discussing it with the community.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "indie-hackers",
+    "name": "Indie Hackers",
+    "url": "https://www.indiehackers.com/products",
+    "description": "A community for independent founders to share products and discuss how they build and grow them.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "dev-community",
+    "name": "DEV Community",
+    "url": "https://dev.to/t/showdev",
+    "description": "A developer publishing community where makers can share technical write-ups about their projects.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "startup-stash",
+    "name": "Startup Stash",
+    "url": "https://startupstash.com",
+    "description": "A directory of tools for startups that accepts product submissions.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "startup-ranking",
+    "name": "Startup Ranking",
+    "url": "https://startupranking.com",
+    "description": "A startup directory where founders can submit their companies.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "startups-fyi",
+    "name": "Startups.fyi",
+    "url": "https://startups.fyi",
+    "description": "A directory of startups and independent businesses that accepts listings.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "sideprojectors",
+    "name": "SideProjectors",
+    "url": "https://sideprojectors.com",
+    "description": "A marketplace where makers can showcase, buy, and sell side projects.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "crunchbase",
+    "name": "Crunchbase",
+    "url": "https://crunchbase.com",
+    "description": "A company database where founders can create and update public startup profiles.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "eu-startups",
+    "name": "EU-Startups",
+    "url": "https://www.eu-startups.com/directory/",
+    "description": "A directory of European startups where founders can submit company listings.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "betabound",
+    "name": "BetaBound",
+    "url": "https://www.centercode.com/betabound",
+    "description": "A beta-testing program that connects companies with testers for unreleased products.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "appsumo",
+    "name": "AppSumo",
+    "url": "https://sell.appsumo.com/",
+    "description": "A marketplace where software vendors can apply to launch a deal for their products.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "stacksocial",
+    "name": "StackSocial",
+    "url": "https://www.stackcommerce.com/advertise",
+    "description": "A marketplace where businesses can apply to distribute software and digital products.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "free-for-dev",
+    "name": "free-for.dev",
+    "url": "https://free-for.dev",
+    "description": "A curated directory of developer services with free tiers that accepts contributions.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "console-dev",
+    "name": "Console.dev",
+    "url": "https://console.dev",
+    "description": "A publication where developers can submit tools for consideration in its newsletter.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "api-list",
+    "name": "API List",
+    "url": "https://apilist.fun",
+    "description": "A directory that accepts submissions for public APIs.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "rapidapi-hub",
+    "name": "RapidAPI Hub",
+    "url": "https://rapidapi.com",
+    "description": "A marketplace where developers can publish and distribute APIs.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "webcurate",
+    "name": "WebCurate",
+    "url": "https://webcurate.co",
+    "description": "A submission-based directory of websites and online tools.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "awesome-self-hosted",
+    "name": "Awesome Self-Hosted",
+    "url": "https://awesome-selfhosted.net/",
+    "description": "A directory of self-hostable open-source software that accepts project submissions.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "libhunt",
+    "name": "LibHunt",
+    "url": "https://libhunt.com",
+    "description": "An open-source discovery site that accepts additions to its library and project catalogs.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "openalternative",
+    "name": "OpenAlternative",
+    "url": "https://openalternative.co",
+    "description": "A directory where makers can submit open-source alternatives to proprietary software.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "open-hub",
+    "name": "Open Hub",
+    "url": "https://openhub.net",
+    "description": "A directory where contributors can add public open-source projects and connect their code repositories.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "linuxlinks",
+    "name": "LinuxLinks",
+    "url": "https://linuxlinks.com",
+    "description": "A software directory that accepts suggestions for Linux and open-source applications.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "opensourcealternative",
+    "name": "OpenSourceAlternative",
+    "url": "https://opensourcealternative.to",
+    "description": "A directory where users can suggest open-source alternatives to commercial software.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "toolify",
+    "name": "Toolify",
+    "url": "https://www.toolify.ai/submit",
+    "description": "An AI tool directory where makers can submit products for discovery.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "nextbigwhat",
+    "name": "NextBigWhat",
+    "url": "https://submit.nextbigwhat.com/",
+    "description": "A startup directory where founders can submit products and company listings.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "designer-news",
+    "name": "Designer News",
+    "url": "https://designernews.co/submit",
+    "description": "A design community that accepts submissions for tools, products, and other links relevant to designers.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "mod-db",
+    "name": "ModDB",
+    "url": "https://www.moddb.com/",
+    "description": "A community and directory where game developers can publish games and mods.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "stompstart",
+    "name": "Stompstart",
+    "url": "https://stompstart.com/",
+    "description": "A startup discovery directory where founders can submit their products.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "springwise",
+    "name": "Springwise",
+    "url": "https://springwise.com/submit-an-innovation/",
+    "description": "A publication that accepts submissions for its directory of innovations with positive social or environmental impact.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "killerstartups",
+    "name": "KillerStartups",
+    "url": "https://killerstartups.com/how-to-submit/",
+    "description": "A startup publication that accepts founder submissions for editorial features.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "financesonline",
+    "name": "FinancesOnline",
+    "url": "https://financesonline.com/add-product",
+    "description": "A business software review site that accepts submissions from SaaS and B2B vendors.",
+    "submission_pricing": null,
+    "traffic": null
+  },
+  {
+    "id": "inc42",
+    "name": "Inc42",
+    "url": "https://inc42.com/startup-submission/",
+    "description": "A startup publication with a submission form for Indian startups seeking coverage.",
+    "submission_pricing": null,
+    "traffic": null
   }
 ]
