@@ -4556,5 +4556,13 @@
     "description": "A curated directory where founders list new startups, SaaS tools and indie products. The free listing requires its badge.",
     "submission_pricing": "free_option",
     "traffic": null
+  },
+  {
+    "id": "sitepatent",
+    "name": "SitePatent",
+    "url": "https://sitepatent.com/submit",
+    "description": "A discovery directory for startups, tools and online products, sorted by category and tech stack. Free listings need its badge; paid plans are one-time.",
+    "submission_pricing": "free_option",
+    "traffic": null
   }
 ]
