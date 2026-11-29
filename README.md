@@ -4,6 +4,13 @@ A curated JSON directory of places to launch and promote your startup, with traf
 
 The dataset lives in [places.json](places.json). Each entry describes one place to share your product. The first entry is Product Hunt.
 
+## Recommended sites
+
+| Site | Global rank | Estimated monthly visits |
+| --- | ---: | ---: |
+| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 |
+| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 |
+
 ## Data format
 
 | Field | Meaning |
@@ -21,6 +28,6 @@ The dataset lives in [places.json](places.json). Each entry describes one place 
 
 Use `null` for unavailable values. Set `traffic` to `null` when no traffic data is available. To refresh an entry, update its traffic figures and `checked_at` together.
 
-## Sources
+## Source
 
-Traffic figures are estimates from Similarweb's reports for [Product Hunt](https://www.similarweb.com/website/producthunt.com/) and [Peerlist](https://www.similarweb.com/website/peerlist.io/).
+Traffic estimates and rankings come from [Similarweb](https://www.similarweb.com/).
