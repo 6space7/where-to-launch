@@ -3591,7 +3591,13 @@
     "url": "https://www.outbrain.com/",
     "description": "Contact Page: blogging guideline",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://outbrain.com/",
+      "monthly_visits": 145900000,
+      "global_rank": null,
+      "country_rank": null
+    }
   },
   {
     "id": "techwalls",
@@ -3599,7 +3605,16 @@
     "url": "https://techwalls.com",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://techwalls.com/",
+      "monthly_visits": 79700,
+      "global_rank": 507952,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 354032
+      }
+    }
   },
   {
     "id": "biggerpockets",
@@ -3607,7 +3622,16 @@
     "url": "https://biggerpockets.com",
     "description": "Contact Page: Contact Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://biggerpockets.com/",
+      "monthly_visits": 672200,
+      "global_rank": 69368,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 15829
+      }
+    }
   },
   {
     "id": "iosstack-friends",
@@ -3647,7 +3671,16 @@
     "url": "https://mamamia.com",
     "description": "Contact Page: Submissions",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://mamamia.com.au/",
+      "monthly_visits": 2100000,
+      "global_rank": 33836,
+      "country_rank": {
+        "country_code": "AU",
+        "rank": 897
+      }
+    }
   },
   {
     "id": "cloud-foundry",
@@ -3671,7 +3704,16 @@
     "url": "https://oilprice.com",
     "description": "Contact Page: Write for Oilprice",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://oilprice.com/",
+      "monthly_visits": 18000000,
+      "global_rank": 5123,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 3368
+      }
+    }
   },
   {
     "id": "mercola",
@@ -3679,7 +3721,16 @@
     "url": "https://www.mercola.com/",
     "description": "Contact Page: Submit a Story",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://mercola.com/",
+      "monthly_visits": 1400000,
+      "global_rank": 44535,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 10862
+      }
+    }
   },
   {
     "id": "pick-the-brain",
@@ -3711,7 +3762,16 @@
     "url": "https://www.utexas.edu/",
     "description": "Contact Page: Procedure",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://utexas.edu/",
+      "monthly_visits": 13400000,
+      "global_rank": 3577,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 855
+      }
+    }
   },
   {
     "id": "techmaster",
@@ -3783,7 +3843,16 @@
     "url": "https://www.psychologytoday.com/us",
     "description": "Contact Page: Writers guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://psychologytoday.com/",
+      "monthly_visits": 20000000,
+      "global_rank": 2691,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 850
+      }
+    }
   },
   {
     "id": "digital-artisans",
@@ -3815,7 +3884,16 @@
     "url": "https://www.additudemag.com/",
     "description": "Contact Page: Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://additudemag.com/",
+      "monthly_visits": 1900000,
+      "global_rank": 36370,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 13216
+      }
+    }
   },
   {
     "id": "shout-me-loud",
@@ -3839,7 +3917,16 @@
     "url": "https://www.mindbodygreen.com/",
     "description": "Contact Page: Contribute",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://mindbodygreen.com/",
+      "monthly_visits": 2500000,
+      "global_rank": 27732,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 8040
+      }
+    }
   },
   {
     "id": "creative-bloq",
@@ -3847,7 +3934,16 @@
     "url": "https://www.creativebloq.com/",
     "description": "Contact Page: Become a Contributor",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://creativebloq.com/",
+      "monthly_visits": 1800000,
+      "global_rank": 42893,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 19347
+      }
+    }
   },
   {
     "id": "infed-org",
@@ -3927,7 +4023,16 @@
     "url": "https://www.inc.com/",
     "description": "Contact Page: Contact us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://inc.com/",
+      "monthly_visits": 4100000,
+      "global_rank": 17984,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 5024
+      }
+    }
   },
   {
     "id": "metalsmith",
@@ -3943,7 +4048,13 @@
     "url": "https://www.benchmarkemail.com/",
     "description": "Contact Page: Contact benchmark",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://benchmarkemail.com/",
+      "monthly_visits": 242500,
+      "global_rank": null,
+      "country_rank": null
+    }
   },
   {
     "id": "whrmarketing",
@@ -3959,7 +4070,16 @@
     "url": "https://startupnation.com",
     "description": "Contact Page: Contribute",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://startupnation.com/",
+      "monthly_visits": 15300,
+      "global_rank": 1617728,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 831183
+      }
+    }
   },
   {
     "id": "menuism",
@@ -4023,7 +4143,16 @@
     "url": "https://dailynews.com",
     "description": "Contact Page: Become A Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://dailynews.com/",
+      "monthly_visits": 772400,
+      "global_rank": 87009,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 19502
+      }
+    }
   },
   {
     "id": "wall-street-journal",
@@ -4031,7 +4160,16 @@
     "url": "https://www.wsj.com/",
     "description": "Contact Page: Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://wsj.com/",
+      "monthly_visits": 81700000,
+      "global_rank": 664,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 195
+      }
+    }
   },
   {
     "id": "product-manager-hq",
@@ -4079,7 +4217,16 @@
     "url": "https://www.edreams.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://edreams.com/",
+      "monthly_visits": 2200000,
+      "global_rank": 20133,
+      "country_rank": {
+        "country_code": "ZA",
+        "rank": 1084
+      }
+    }
   },
   {
     "id": "boarding-area",
@@ -4087,7 +4234,16 @@
     "url": "https://boardingarea.com/",
     "description": "Contact Page: Become a Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://boardingarea.com/",
+      "monthly_visits": 618400,
+      "global_rank": 105603,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 39440
+      }
+    }
   },
   {
     "id": "product-school",
@@ -4119,7 +4275,16 @@
     "url": "https://theplanetd.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://theplanetd.com/",
+      "monthly_visits": 29000,
+      "global_rank": 1012868,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 519534
+      }
+    }
   },
   {
     "id": "b2bmarketing",
@@ -4135,7 +4300,16 @@
     "url": "https://indiewire.com",
     "description": "Contact Page: Contact us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://indiewire.com/",
+      "monthly_visits": 4500000,
+      "global_rank": 13298,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 4575
+      }
+    }
   },
   {
     "id": "modern-mom",
@@ -4143,7 +4317,16 @@
     "url": "https://modernmom.com",
     "description": "Contact Page: Contact Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://modernmom.com/",
+      "monthly_visits": 3100,
+      "global_rank": 4138760,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 1363501
+      }
+    }
   },
   {
     "id": "content-marketing-institute",
@@ -4151,7 +4334,16 @@
     "url": "https://contentmarketinginstitute.com/blog/blog-guidelines/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://contentmarketinginstitute.com/",
+      "monthly_visits": 67200,
+      "global_rank": 559946,
+      "country_rank": {
+        "country_code": "SA",
+        "rank": 18357
+      }
+    }
   },
   {
     "id": "marketingprofs",
@@ -4159,7 +4351,16 @@
     "url": "https://www.marketingprofs.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://marketingprofs.com/",
+      "monthly_visits": 72100,
+      "global_rank": 500777,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 310138
+      }
+    }
   },
   {
     "id": "the-foodellers",
@@ -4175,7 +4376,16 @@
     "url": "https://www.kevinmd.com/",
     "description": "Contact Page: Submit Guest Post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://kevinmd.com/",
+      "monthly_visits": 132100,
+      "global_rank": 339789,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 113937
+      }
+    }
   },
   {
     "id": "product-hunt-slack-community",
@@ -4199,7 +4409,16 @@
     "url": "https://www.disneyfoodblog.com/",
     "description": "Contact Page: Guest Post Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://disneyfoodblog.com/",
+      "monthly_visits": 1000000,
+      "global_rank": 59662,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 14331
+      }
+    }
   },
   {
     "id": "mailjet",
@@ -4207,7 +4426,13 @@
     "url": "https://www.mailjet.com/contributor-guidelines/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://mailjet.com/",
+      "monthly_visits": 658300,
+      "global_rank": null,
+      "country_rank": null
+    }
   },
   {
     "id": "george-papatheodorou-blog",
@@ -4247,7 +4472,16 @@
     "url": "https://pragprog.com",
     "description": "Contact Page: Write with us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://pragprog.com/",
+      "monthly_visits": 71400,
+      "global_rank": 476952,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 366598
+      }
+    }
   },
   {
     "id": "life-hacker",
@@ -4255,7 +4489,16 @@
     "url": "https://lifehacker.com",
     "description": "Contact Page: Contribute",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://lifehacker.com/",
+      "monthly_visits": 4300000,
+      "global_rank": 18051,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 5835
+      }
+    }
   },
   {
     "id": "the-blog-herald",
@@ -4287,7 +4530,16 @@
     "url": "https://foundr.com",
     "description": "Contact Page: Contributors Form",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://foundr.com/",
+      "monthly_visits": 94900,
+      "global_rank": 390774,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 292236
+      }
+    }
   },
   {
     "id": "silicon-prairie-tech",
