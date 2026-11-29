@@ -23,4 +23,4 @@ Use `null` for unavailable values. Set `traffic` to `null` when no traffic data 
 
 ## Sources
 
-Traffic figures are estimates from [Similarweb's Product Hunt report](https://www.similarweb.com/website/producthunt.com/). The [Product Hunt launch guide](https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works) confirms that submitting a launch is free.
+Traffic figures are estimates from [Similarweb's Product Hunt report](https://www.similarweb.com/website/producthunt.com/).
