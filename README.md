@@ -17,8 +17,14 @@ The dataset lives in [places.json](places.json). Each entry describes one place 
 | [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | Technical projects people can try and discuss with the makers. |
 | [Indie Hackers](https://www.indiehackers.com/products) | — | — | Indie products shared with a community of founders and bootstrappers. |
 | [AlternativeTo](https://alternativeto.net) | — | — | Software people can discover while searching for alternatives. |
-| [G2](https://www.g2.com/) | — | — | Eligible B2B software with one profile across G2, Capterra, GetApp, and Software Advice. |
+| [G2](https://www.g2.com/) | — | — | Eligible B2B software listings managed across G2, Capterra, GetApp, and Software Advice in one dashboard. |
 | [SourceForge](https://sourceforge.net) | — | — | Software and open-source projects that benefit from a browsable listing. |
+| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | Production-ready software seeking paying customers through a reviewed deal campaign. |
+| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | API products looking for marketplace discovery and optional monetization. |
+| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | AI tools with a budget for a paid directory listing. |
+| [ModDB](https://www.moddb.com/) | 6,416 | 7,300,000 | Indie games and mods looking for visibility with a gaming community. |
+| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | Self-hostable open-source tools positioned as alternatives to proprietary software. |
+| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | Indian startups pitching for editorial coverage in their startup ecosystem. |
 
 A dash indicates that traffic figures are unavailable.
 
