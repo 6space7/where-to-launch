@@ -6,10 +6,21 @@ The dataset lives in [places.json](places.json). Each entry describes one place 
 
 ## Recommended sites
 
-| Site | Global rank | Estimated monthly visits |
-| --- | ---: | ---: |
-| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 |
-| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 |
+| Site | Global rank | Estimated monthly visits | Good fit for |
+| --- | ---: | ---: | --- |
+| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 | Broad product launches aimed at early adopters. |
+| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | Weekly launches for projects aimed at developers and designers. |
+| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | General product launches with a free queue and optional date selection. |
+| [BetaList](https://betalist.com) | 146,676 | 274,200 | Early-stage startups looking for beta users. Submission is paid. |
+| [DevHunt](https://devhunt.org) | 370,668 | 106,900 | Developer tools. Basic listings are free and scheduled launches cost $49. |
+| [PeerPush](https://peerpush.com) | — | — | Ongoing discovery after launch, with a free submission queue. |
+| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | Technical projects people can try and discuss with the makers. |
+| [Indie Hackers](https://www.indiehackers.com/products) | — | — | Indie products shared with a community of founders and bootstrappers. |
+| [AlternativeTo](https://alternativeto.net) | — | — | Software people can discover while searching for alternatives. |
+| [G2](https://www.g2.com/) | — | — | Eligible B2B software with one profile across G2, Capterra, GetApp, and Software Advice. |
+| [SourceForge](https://sourceforge.net) | — | — | Software and open-source projects that benefit from a browsable listing. |
+
+A dash indicates that traffic figures are unavailable.
 
 ## Data format
 
