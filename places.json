@@ -1803,7 +1803,16 @@
     "url": "https://www.angellist.com/",
     "description": "If you need funds to raise funding for your startup, Angellist is a great platform to build a community that will help you get seed funding.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://angellist.com/",
+      "monthly_visits": 390700,
+      "global_rank": 108999,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 34410
+      }
+    }
   },
   {
     "id": "signupfirst",
@@ -1851,7 +1860,16 @@
     "url": "http://www.wired.com/",
     "description": "Get in-depth coverage of current and future trends in technology.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://wired.com/",
+      "monthly_visits": 12300000,
+      "global_rank": 6486,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 2001
+      }
+    }
   },
   {
     "id": "techradar",
@@ -1859,7 +1877,16 @@
     "url": "https://www.techradar.com/how-to/how-to-pitch-your-ideas-to-techradar",
     "description": "Consumer technology news and reviews.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://techradar.com/",
+      "monthly_visits": 12200000,
+      "global_rank": 5810,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 2558
+      }
+    }
   },
   {
     "id": "fastcompany",
@@ -1867,7 +1894,16 @@
     "url": "http://www.fastcompany.com/",
     "description": "Inspiring readers to think beyond traditional boundaries.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://fastcompany.com/",
+      "monthly_visits": 4100000,
+      "global_rank": 17470,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 4775
+      }
+    }
   },
   {
     "id": "the-register-uk",
@@ -1875,7 +1911,16 @@
     "url": "http://www.theregister.co.uk/",
     "description": "Science and technology news for the world.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://theregister.com/",
+      "monthly_visits": 2800000,
+      "global_rank": 26669,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 13367
+      }
+    }
   },
   {
     "id": "tech-in-asia",
@@ -1883,7 +1928,16 @@
     "url": "https://www.techinasia.com/",
     "description": "Bringing Asia’s tech and startup news to the world.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://techinasia.com/",
+      "monthly_visits": 475400,
+      "global_rank": 100903,
+      "country_rank": {
+        "country_code": "ID",
+        "rank": 8533
+      }
+    }
   },
   {
     "id": "iamwire",
@@ -1915,7 +1969,16 @@
     "url": "http://startupbeat.com/",
     "description": "Featuring startup pitches, success stories, & funding news.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://startupbeat.com/",
+      "monthly_visits": 5400,
+      "global_rank": 2973631,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 1755486
+      }
+    }
   },
   {
     "id": "mactrast",
@@ -1923,7 +1986,16 @@
     "url": "http://www.mactrast.com/",
     "description": "News site providing users with up to date news on all things Mac.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://mactrast.com/",
+      "monthly_visits": 70600,
+      "global_rank": 452560,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 131725
+      }
+    }
   },
   {
     "id": "iphone-life",
@@ -1931,7 +2003,16 @@
     "url": "http://www.iphonelife.com/",
     "description": "Magazine listing iPhone & iPad related stories.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://iphonelife.com/",
+      "monthly_visits": 329100,
+      "global_rank": 170871,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 54975
+      }
+    }
   },
   {
     "id": "killer-app-review",
@@ -1947,7 +2028,16 @@
     "url": "http://www.macstories.net/",
     "description": "Weblog about iOS & OS X news, app reviews, and stories",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://macstories.net/",
+      "monthly_visits": 166800,
+      "global_rank": 301240,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 255417
+      }
+    }
   },
   {
     "id": "app-shopper",
@@ -2003,7 +2093,16 @@
     "url": "http://appleinsider.com/",
     "description": "Rumors and news on everything apple",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://appleinsider.com/",
+      "monthly_visits": 1900000,
+      "global_rank": 38322,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 15680
+      }
+    }
   },
   {
     "id": "macworld",
@@ -2011,7 +2110,16 @@
     "url": "http://www.macworld.co.uk/",
     "description": "Apple, Mac, iPhone & iPad news, reviews, tutorials, videos, etc.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://macworld.com/",
+      "monthly_visits": 1600000,
+      "global_rank": 48960,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 20514
+      }
+    }
   },
   {
     "id": "imore",
@@ -2027,7 +2135,16 @@
     "url": "http://www.superbcrew.com/",
     "description": "Website covering technology and internet startups.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://superbcrew.com/",
+      "monthly_visits": 32400,
+      "global_rank": 960607,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 726614
+      }
+    }
   },
   {
     "id": "techli",
@@ -2051,7 +2168,16 @@
     "url": "http://www.redmondpie.com/",
     "description": "Covering tech startups.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://redmondpie.com/",
+      "monthly_visits": 200400,
+      "global_rank": 252726,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 139919
+      }
+    }
   },
   {
     "id": "crazy-about-starup",
@@ -2099,7 +2225,16 @@
     "url": "http://www.androidpolice.com/",
     "description": "News & reviews of Android hardware and software.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://androidpolice.com/",
+      "monthly_visits": 4700000,
+      "global_rank": 16508,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 6670
+      }
+    }
   },
   {
     "id": "talkandroid",
@@ -2107,7 +2242,16 @@
     "url": "http://www.talkandroid.com/",
     "description": "Latest Android news, applications, interviews and rumours.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://talkandroid.com/",
+      "monthly_visits": 174600,
+      "global_rank": 286879,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 170686
+      }
+    }
   },
   {
     "id": "android-authority",
@@ -2115,7 +2259,16 @@
     "url": "http://androidauthority.com/",
     "description": "Blog dedicated to providing expert tips, news, reviews on Android Phones, Apps, Android Tablet, Rooting & Howtos.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://androidauthority.com/",
+      "monthly_visits": 5800000,
+      "global_rank": 14120,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 6069
+      }
+    }
   },
   {
     "id": "touch-my-apps",
@@ -2195,7 +2348,16 @@
     "url": "http://techcrunch.com/tips/",
     "description": "The chances of you getting covered through this are very rare but it may work if you can give some spin to your sales pitch.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://techcrunch.com/",
+      "monthly_visits": 8600000,
+      "global_rank": 9165,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 3207
+      }
+    }
   },
   {
     "id": "mashable",
@@ -2203,7 +2365,16 @@
     "url": "https://mashable.com/",
     "description": "Mashable often covers consumer-based startups directories",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://mashable.com/",
+      "monthly_visits": 15100000,
+      "global_rank": 5022,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 1731
+      }
+    }
   },
   {
     "id": "makeuseof",
@@ -2211,7 +2382,16 @@
     "url": "http://www.makeuseof.com/",
     "description": "MakeUseOf is a technology website, focused on bridging the connection between users, computers, devices and the Internet through education.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://makeuseof.com/",
+      "monthly_visits": 5100000,
+      "global_rank": 16181,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 6099
+      }
+    }
   },
   {
     "id": "business-and-entrepreneurship-ideas-combating-unemployment",
