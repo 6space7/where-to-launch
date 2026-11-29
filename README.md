@@ -51,10 +51,9 @@ Add one object to the array in [places.json](places.json). Use a unique lowercas
 
 Set `submission_pricing` to `free`, `free_option` when free and paid options are available, `paid` when payment is required, or `null` when the cost is unknown. Use current Similarweb estimates for `traffic` and leave it `null` if figures are unavailable.
 
-Validate the JSON, commit the change, and push your branch to your fork.
+Commit the change and push your branch to your fork.
 
 ```sh
-python3 -m json.tool places.json > /dev/null
 git add places.json
 git commit -m "feat: add example launch site"
 git push -u origin add-launch-site
