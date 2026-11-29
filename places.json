@@ -4548,5 +4548,13 @@
     "description": "Group of chat channels for prairie-based developers, designers, marketers, and other professionals",
     "submission_pricing": "free",
     "traffic": null
+  },
+  {
+    "id": "mediapronet",
+    "name": "MediaProNet",
+    "url": "https://mediapronet.com/",
+    "description": "A curated directory where founders list new startups, SaaS tools and indie products. The free listing requires its badge.",
+    "submission_pricing": "free_option",
+    "traffic": null
   }
 ]
