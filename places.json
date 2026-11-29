@@ -2527,7 +2527,16 @@
     "url": "https://investing.com",
     "description": "Contact Page: Editorial Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://investing.com/",
+      "monthly_visits": 124500000,
+      "global_rank": 446,
+      "country_rank": {
+        "country_code": "TR",
+        "rank": 90
+      }
+    }
   },
   {
     "id": "fooddive",
@@ -2535,7 +2544,16 @@
     "url": "https://www.fooddive.com/",
     "description": "Contact Page: Submit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://fooddive.com/",
+      "monthly_visits": 268700,
+      "global_rank": 204581,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 64198
+      }
+    }
   },
   {
     "id": "hackclub",
@@ -2591,7 +2609,16 @@
     "url": "https://tutorful.com",
     "description": "Contact Page: Become A Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://tutorful.co.uk/",
+      "monthly_visits": 237400,
+      "global_rank": 169304,
+      "country_rank": {
+        "country_code": "GB",
+        "rank": 8371
+      }
+    }
   },
   {
     "id": "meteor-chef",
@@ -2615,7 +2642,16 @@
     "url": "https://www.saveur.com/",
     "description": "Contact Page: Guidelines/Submission",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://saveur.com/",
+      "monthly_visits": 439000,
+      "global_rank": 120830,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 39703
+      }
+    }
   },
   {
     "id": "nocode",
@@ -2631,7 +2667,16 @@
     "url": "https://coschedule.com/blog/write-for-us",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://coschedule.com/",
+      "monthly_visits": 163100,
+      "global_rank": 222478,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 95374
+      }
+    }
   },
   {
     "id": "zewo",
@@ -2655,7 +2700,16 @@
     "url": "https://thepienews.com/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://thepienews.com/",
+      "monthly_visits": 225800,
+      "global_rank": 228384,
+      "country_rank": {
+        "country_code": "AU",
+        "rank": 19409
+      }
+    }
   },
   {
     "id": "getresponse",
@@ -2663,7 +2717,16 @@
     "url": "https://getresponse.com",
     "description": "Getresponse is a popular lead automation tool. Its blog is read by almost 9 million readers every month. Contact Page: Write For Us",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://getresponse.com/",
+      "monthly_visits": 2200000,
+      "global_rank": 23704,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 19198
+      }
+    }
   },
   {
     "id": "go-abroad",
@@ -2671,7 +2734,16 @@
     "url": "https://goabroad.com",
     "description": "Contact Page: Become a Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://goabroad.com/",
+      "monthly_visits": 358700,
+      "global_rank": 137059,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 70604
+      }
+    }
   },
   {
     "id": "hostel-bookers",
@@ -2711,7 +2783,16 @@
     "url": "https://www.elephantjournal.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://elephantjournal.com/",
+      "monthly_visits": 346900,
+      "global_rank": 152761,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 87250
+      }
+    }
   },
   {
     "id": "techlila",
@@ -2727,7 +2808,13 @@
     "url": "https://creately.com",
     "description": "Contact Page: Contact",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://creately.com/",
+      "monthly_visits": 908900,
+      "global_rank": null,
+      "country_rank": null
+    }
   },
   {
     "id": "under-construction-page",
@@ -2831,7 +2918,16 @@
     "url": "https://cafemom.com",
     "description": "Contact Page: Submit A Story",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://cafemom.com/",
+      "monthly_visits": 790800,
+      "global_rank": 72432,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 27252
+      }
+    }
   },
   {
     "id": "itechcode",
@@ -2863,7 +2959,16 @@
     "url": "https://www.asu.edu/",
     "description": "Contact Page: Write For us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://asu.edu/",
+      "monthly_visits": 15200000,
+      "global_rank": 2711,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 642
+      }
+    }
   },
   {
     "id": "beezzly",
@@ -2895,7 +3000,16 @@
     "url": "https://hongkiat.com",
     "description": "Contact Page: Become A Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://hongkiat.com/",
+      "monthly_visits": 160800,
+      "global_rank": 285035,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 261610
+      }
+    }
   },
   {
     "id": "babeljs",
@@ -2943,7 +3057,16 @@
     "url": "https://venturebeat.com",
     "description": "Contact Page: Guest Post Submissions",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://venturebeat.com/",
+      "monthly_visits": 921300,
+      "global_rank": 74011,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 47754
+      }
+    }
   },
   {
     "id": "deasilex-com",
@@ -2975,7 +3098,16 @@
     "url": "https://moneysavingmom.com/",
     "description": "Contact Page: Submit a guest Post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://moneysavingmom.com/",
+      "monthly_visits": 338300,
+      "global_rank": 143395,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 29477
+      }
+    }
   },
   {
     "id": "northcutt",
@@ -2991,7 +3123,16 @@
     "url": "https://forbes.com",
     "description": "Contact Page: Contact",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://forbes.com/",
+      "monthly_visits": 57200000,
+      "global_rank": 1193,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 410
+      }
+    }
   },
   {
     "id": "collabhub",
@@ -3007,7 +3148,16 @@
     "url": "https://www.socialmediaexaminer.com/writers/",
     "description": "Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://socialmediaexaminer.com/",
+      "monthly_visits": 112000,
+      "global_rank": 373605,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 338374
+      }
+    }
   },
   {
     "id": "tricky-enough",
@@ -3055,7 +3205,16 @@
     "url": "https://edutopia.com",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://edutopia.org/",
+      "monthly_visits": 1200000,
+      "global_rank": 58483,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 15867
+      }
+    }
   },
   {
     "id": "saas-comunity",
@@ -3079,7 +3238,16 @@
     "url": "https://www.t-nation.com/",
     "description": "Contact Page: Contribute",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://t-nation.com/",
+      "monthly_visits": 394400,
+      "global_rank": 117473,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 59432
+      }
+    }
   },
   {
     "id": "launch",
@@ -3095,7 +3263,16 @@
     "url": "https://healthline.com",
     "description": "Contact Page: Submit Guest Post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://healthline.com/",
+      "monthly_visits": 38300000,
+      "global_rank": 1214,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 597
+      }
+    }
   },
   {
     "id": "keyanalyzer",
@@ -3159,7 +3336,16 @@
     "url": "https://babycenter.com",
     "description": "Contact Page: Contact",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://babycenter.com/",
+      "monthly_visits": 6300000,
+      "global_rank": 10621,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 4024
+      }
+    }
   },
   {
     "id": "hubspot",
@@ -3167,7 +3353,16 @@
     "url": "https://hubspot.com",
     "description": "With more than 32 million monthly visits and Domain authority of 92, HubSpot is the perfect place to guest post for free. Contact Page: Guest Blogging Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://hubspot.com/",
+      "monthly_visits": 44100000,
+      "global_rank": 562,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 371
+      }
+    }
   },
   {
     "id": "wp-newsify",
@@ -3199,7 +3394,16 @@
     "url": "https://www.moneycrashers.com/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://moneycrashers.com/",
+      "monthly_visits": 69700,
+      "global_rank": 577809,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 208243
+      }
+    }
   },
   {
     "id": "stamplay",
@@ -3223,7 +3427,16 @@
     "url": "https://addicted2success.com/",
     "description": "Contact Page: Write for us",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://addicted2success.com/",
+      "monthly_visits": 76100,
+      "global_rank": 513581,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 397250
+      }
+    }
   },
   {
     "id": "craft-gossip",
@@ -3231,7 +3444,16 @@
     "url": "https://craftgossip.com",
     "description": "Contact Page: Write for us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://craftgossip.com/",
+      "monthly_visits": 394700,
+      "global_rank": 141663,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 41041
+      }
+    }
   },
   {
     "id": "node-js",
@@ -3247,7 +3469,16 @@
     "url": "https://entrepreneur.com",
     "description": "Contact Page: Contact Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://entrepreneur.com/",
+      "monthly_visits": 1600000,
+      "global_rank": 44841,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 17349
+      }
+    }
   },
   {
     "id": "wise-bread",
@@ -3255,7 +3486,16 @@
     "url": "https://wisebread.com",
     "description": "Travel & Tourism Blogs Free Guest Post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://wisebread.com/",
+      "monthly_visits": 134700,
+      "global_rank": 345192,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 161378
+      }
+    }
   },
   {
     "id": "trello-community-on-slack",
