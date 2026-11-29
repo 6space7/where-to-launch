@@ -1,0 +1,19 @@
+[
+  {
+    "id": "product-hunt",
+    "name": "Product Hunt",
+    "url": "https://www.producthunt.com/",
+    "description": "A community where makers launch new products and get feedback from early adopters.",
+    "submission_pricing": "free",
+    "traffic": {
+      "checked_at": "2026-11-29",
+      "target_url": "https://www.producthunt.com/",
+      "monthly_visits": 5700000,
+      "global_rank": 12128,
+      "country_rank": {
+        "country_code": "US",
+        "rank": 5772
+      }
+    }
+  }
+]
