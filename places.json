@@ -4564,5 +4564,13 @@
     "description": "A discovery directory for startups, tools and online products, sorted by category and tech stack. Free listings need its badge; paid plans are one-time.",
     "submission_pricing": "free_option",
     "traffic": null
+  },
+  {
+    "id": "newlaunch",
+    "name": "NewLaunch",
+    "url": "https://newlaunch.app/submit",
+    "description": "A daily launch platform where makers launch products and the community upvotes them. A new board starts every day at midnight UTC.",
+    "submission_pricing": "free",
+    "traffic": null
   }
 ]
